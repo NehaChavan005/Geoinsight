@@ -134,10 +134,24 @@ def calculate_ndvi(boundary_geom, raster_dir) -> dict:
     b4_path, b8_path = _resolve_ndvi_band_files(raster_dir, district_id)
 
     value = _calculate_ndvi(b4_path, b8_path, boundary_path)
+    try:
+        red_clipped, _, red_meta = clip_raster_to_boundary(b4_path, boundary_path)
+        nir_clipped, _, nir_meta = clip_raster_to_boundary(b8_path, boundary_path)
+        red = red_clipped[0]
+        nir = nir_clipped[0]
+        valid = (
+            (red > 0)
+            & (nir > 0)
+            & __import__("numpy").isfinite(red)
+            & __import__("numpy").isfinite(nir)
+        )
+        pixel_count = int(valid.sum())
+    except Exception:
+        pixel_count = None
 
     return {
         "average_ndvi": float(value),
-        "pixel_count": None,
+        "pixel_count": pixel_count,
         "source": "Sentinel-2",
     }
 

@@ -51,6 +51,8 @@ def calculate_ndvi_array(
     """
     red = np.asarray(red, dtype=np.float32)
     nir = np.asarray(nir, dtype=np.float32)
+    red = np.where(red <= 0.0, np.nan, red)
+    nir = np.where(nir <= 0.0, np.nan, nir)
 
     denominator = nir + red
     ndvi = np.full(denominator.shape, np.nan, dtype=np.float32)
@@ -151,3 +153,23 @@ def calculate_ndvi(
         )
 
     return float(np.mean(ndvi_valid))
+
+
+def mask_cloud_and_shadow(
+    qa_pixels: NDArray[np.integer],
+    scl_pixels: NDArray[np.integer] | None = None,
+) -> NDArray[np.bool_]:
+    """Return a valid-pixel mask for Sentinel-2 QA60/SCL cloud indicators.
+
+    QA60: bit 10 = clouds, bit 11 = cirrus.
+    SCL: 3 = cloud shadow, 8/9/10 = medium/high cloud/cirrus,
+    11 = snow/ice. The snow class is excluded as it is not vegetated
+    surface for the NDVI mean.
+    """
+    qa = np.asarray(qa_pixels)
+    valid = ~((qa & (1 << 10)) != 0)
+    valid &= ~((qa & (1 << 11)) != 0)
+    if scl_pixels is not None:
+        scl = np.asarray(scl_pixels)
+        valid &= ~np.isin(scl, (3, 8, 9, 10, 11))
+    return valid

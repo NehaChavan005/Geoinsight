@@ -179,16 +179,25 @@ def load_boundary_geometry(boundary_path: str | Path = BOUNDARY_PATH) -> ee.Geom
 
 
 def _apply_s2_cloud_mask(image: ee.Image) -> ee.Image:
-    """Mask cloud and cirrus pixels in a Sentinel-2 SR image via QA60."""
+    """Mask QA60 clouds/cirrus and SCL cloud-shadow/cloud/snow classes."""
     qa = image.select("QA60")
     cloud_bit_mask = 1 << 10
     cirrus_bit_mask = 1 << 11
-    cloud_mask = (
+    qa_mask = (
         qa.bitwiseAnd(cloud_bit_mask).eq(0).And(
             qa.bitwiseAnd(cirrus_bit_mask).eq(0)
         )
     )
-    return image.updateMask(cloud_mask)
+    scl_mask = image.select("SCL").neq(3).And(
+        image.select("SCL").neq(8)
+    ).And(
+        image.select("SCL").neq(9)
+    ).And(
+        image.select("SCL").neq(10)
+    ).And(
+        image.select("SCL").neq(11)
+    )
+    return image.updateMask(qa_mask.And(scl_mask))
 
 
 def build_sentinel2_composite(

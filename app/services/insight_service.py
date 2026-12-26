@@ -120,6 +120,9 @@ def generate_insight(district: str, state: str, month: str, indicators: dict) ->
         text = _call_ollama(prompt)
         if not text:
             raise RuntimeError("empty LLM response")
+        forbidden = ("definitely", "guaranteed", "100% accurate", "long-term trend")
+        if any(term in text.lower() for term in forbidden):
+            raise RuntimeError("Unsupported certainty claim")
         logger.info("LLM insight generated via %s", OLLAMA_MODEL)
         return {"model": OLLAMA_MODEL, "fallback": False, "insight": text}
     except Exception as exc:

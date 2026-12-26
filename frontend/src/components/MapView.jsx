@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import '../styles/MapView.css';
-import { getDistrictId, fetchBoundary, fetchLayer } from '../services/apiClient';
+import { getDistrictId, fetchBoundary, fetchLayer, fetchStateBoundary } from '../services/apiClient';
 
 // Re-fits the map viewport whenever the selected district boundary changes.
 function FitBounds({ bounds }) {
@@ -92,7 +92,7 @@ function LayersBox({ isLightMode, layers, loading, errors, onToggle }) {
 
 const LAYER_KEYS = { NDVI: 'ndvi', 'Surface Water': 'water', Rainfall: 'rainfall' };
 
-export default function MapView({ data, district, month, mapRef, isLightMode, fill = false }) {
+export default function MapView({ data, district, stateId, stateName, month, mapRef, isLightMode, fill = false }) {
   const [layers, setLayers] = useState({
     Boundary: true,
     'Surface Water': false,
@@ -100,6 +100,7 @@ export default function MapView({ data, district, month, mapRef, isLightMode, fi
     Rainfall: false,
   });
   const [assamGeo, setAssamGeo] = useState(null);
+  const [stateGeo, setStateGeo] = useState(null);
   const [boundaryGeo, setBoundaryGeo] = useState(null);
   const [overlays, setOverlays] = useState({ ndvi: null, water: null, rainfall: null });
   const [overlayLoading, setOverlayLoading] = useState({ ndvi: false, water: false, rainfall: false });
@@ -112,13 +113,31 @@ export default function MapView({ data, district, month, mapRef, isLightMode, fi
       .catch((error) => console.error('Error loading Assam map data:', error));
   }, []);
 
+  useEffect(() => {
+    if (!stateId) return;
+    let cancelled = false;
+    fetchStateBoundary(stateId)
+      .then((feature) => {
+        if (!cancelled) setStateGeo(feature);
+      })
+      .catch((error) => {
+        if (!cancelled) {
+          console.warn('State boundary load failed:', error);
+          setStateGeo(null);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [stateId]);
+
   // Real district boundary straight from the backend.
   useEffect(() => {
     let cancelled = false;
     setBoundaryGeo(null);
     setOverlays({ ndvi: null, water: null, rainfall: null });
     setOverlayErrors({ ndvi: null, water: null, rainfall: null });
-    getDistrictId(district)
+    getDistrictId(district, stateName)
       .then((districtId) => fetchBoundary(districtId))
       .then((feature) => {
         if (!cancelled) setBoundaryGeo(feature);
@@ -215,10 +234,10 @@ export default function MapView({ data, district, month, mapRef, isLightMode, fi
         )}
 
         {/* State context boundaries */}
-        {layers.Boundary && assamGeo && (
+        {layers.Boundary && (stateGeo || assamGeo) && (
           <GeoJSON
-            key={isLightMode ? 'assam-light' : 'assam-dark'}
-            data={assamGeo}
+            key={`${stateId || 'assam'}-${isLightMode ? 'light' : 'dark'}`}
+            data={stateGeo || assamGeo}
             pathOptions={assamStyle}
           />
         )}

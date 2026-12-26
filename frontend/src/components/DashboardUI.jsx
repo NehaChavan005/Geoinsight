@@ -9,15 +9,18 @@ import BottomSection from './BottomSection';
 import IntelligencePanel from './IntelligencePanel';
 import ParticleFlow from './ParticleFlow';
 import GlassCard from './GlassCard';
-import { fetchEnvironmentData, fetchInsight, getDistrictId } from '../services/apiClient';
+import { fetchEnvironmentData, fetchInsight, getDistrictId, fetchMlStatus, fetchRainfallModel, trainMlModels } from '../services/apiClient';
 
 export default function DashboardUI({ isLightMode, toggleTheme }) {
   const [activeView, setActiveView] = useState('dashboard'); // 'dashboard' | 'map'
   const isMapView = activeView === 'map';
   const [district, setDistrict] = useState('Kamrup');
+  const [stateId, setStateId] = useState('IN-AS');
+  const [stateName, setStateName] = useState('Assam');
   const [month, setMonth] = useState('2026-06');
   const [data, setData] = useState(null);
   const [insight, setInsight] = useState(null);
+  const [mlData, setMlData] = useState(null);
   const [error, setError] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
   const [particles, setParticles] = useState(false);
@@ -29,13 +32,25 @@ export default function DashboardUI({ isLightMode, toggleTheme }) {
     setParticles(true);
     setTimeout(() => setParticles(false), 2200);
     try {
-      const districtId = await getDistrictId(district);
+      const districtId = await getDistrictId(district, stateName);
       const [env, ai] = await Promise.all([
         fetchEnvironmentData(districtId, month),
         fetchInsight(districtId, month),
       ]);
       setData(env);
       setInsight(ai);
+      try {
+        let status = await fetchMlStatus();
+        if (!status.trained) {
+          await trainMlModels();
+          status = await fetchMlStatus();
+        }
+        const model = await fetchRainfallModel();
+        setMlData({ status, model });
+      } catch (mlError) {
+        console.warn('ML model data unavailable:', mlError);
+        setMlData(null);
+      }
     } catch (err) {
       console.error('GeoInsight API request failed:', err);
       setError(err && err.message ? err.message : 'Request failed');
@@ -91,6 +106,9 @@ export default function DashboardUI({ isLightMode, toggleTheme }) {
             <ControlBar
               district={district}
               setDistrict={setDistrict}
+              stateId={stateId}
+              setStateId={setStateId}
+              setStateName={setStateName}
               month={month}
               setMonth={setMonth}
               onGenerate={handleGenerate}
@@ -122,7 +140,7 @@ export default function DashboardUI({ isLightMode, toggleTheme }) {
               animateBorder
               isLightMode={isLightMode}
             >
-              <MapView data={data} district={district} month={month} mapRef={mapRef} isLightMode={isLightMode} fill={isMapView} />
+              <MapView data={data} district={district} stateId={stateId} stateName={stateName} month={month} mapRef={mapRef} isLightMode={isLightMode} fill={isMapView} />
             </GlassCard>
 
             {!isMapView && data && (
@@ -142,7 +160,7 @@ export default function DashboardUI({ isLightMode, toggleTheme }) {
           {/* Right: intelligence panel (dashboard view only) */}
           {!isMapView && (
             <div className="xl:col-span-2 min-w-0">
-              <IntelligencePanel data={data} insight={insight} loading={isLoading} isLightMode={isLightMode} />
+              <IntelligencePanel data={data} insight={insight} ml={mlData} loading={isLoading} isLightMode={isLightMode} />
             </div>
           )}
         </div>

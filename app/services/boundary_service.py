@@ -7,17 +7,39 @@ from pathlib import Path
 
 from app.config import get_district_config
 from app.exceptions import DataNotFoundError, DistrictNotFoundError
+from app.admin.region_store import (
+    get_district_boundary as get_region_district_boundary,
+    resolve_district,
+)
 
 
 def get_district_config_or_raise(district_id: str) -> dict:
     config = get_district_config(district_id)
-    if config is None:
+    if config is not None:
+        return config
+    district = resolve_district(district_id)
+    if district is None:
         raise DistrictNotFoundError(district_id)
-    return config
+    if district["state_name"] == "Assam" and district["name"] == "Kamrup":
+        legacy = get_district_config("kamrup")
+        if legacy is not None:
+            return legacy
+    return {
+        "display_name": district["name"],
+        "state": district["state_name"],
+        "boundary_path": None,
+        "state_id": district["state_id"],
+        "district_id": district["id"],
+    }
 
 
 def _load_feature_collection(district_id: str) -> dict:
     config = get_district_config_or_raise(district_id)
+    if config.get("boundary_path") is None:
+        feature = get_region_district_boundary(config["district_id"])
+        if feature is None:
+            raise DataNotFoundError("Boundary", district_id)
+        return feature
     boundary_path = Path(config["boundary_path"])
     if not boundary_path.exists():
         raise DataNotFoundError("Boundary", district_id)

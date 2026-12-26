@@ -343,3 +343,53 @@ The `frontend/` directory contains the React + Leaflet app. It consumes the
 endpoints above: `/districts` populates the dropdown, `/environment` renders
 the stats panel, `/districts/{id}/boundary` draws the boundary, `/layers/{type}`
 draws overlays, and `/insight` shows the insight card.
+
+## India-wide administrative registry (Module 1)
+
+GeoInsight now includes an API-backed registry for India, 36 state/UT records,
+and 641 Census 2011 district records. The frontend loads states/UTs and districts
+from FastAPI instead of using a hardcoded fallback.
+
+See [MODULE1.md](MODULE1.md) for the data source, MIT licensing,
+dataset vintage, SQLite schema, PostGIS evaluation, rename/version strategy,
+and testing/assignment guidance. Regional endpoints are documented in [API.md](API.md).
+
+Geographical coverage is intentionally separate from environmental coverage:
+every registered district can be selected and shown geographically, but only
+districts with configured raster datasets are marked as environmentally supported.
+
+## Environmental Intelligence (Module 2)
+
+GeoInsight includes improved NDVI cloud masking, CHIRPS monthly/period rainfall,
+JRC historical surface-water change, provenance cataloging, raster validation,
+and explicit dataset availability APIs.
+
+See [MODULE2.md](MODULE2.md) for indicator units, temporal coverage,
+acquisition and processing provenance, COG/TiTiler design, background ingestion,
+and planned indicators that are not currently represented by fake data.
+
+## Machine Learning (Module 3)
+
+GeoInsight includes model training and anomaly APIs based on the real 33-district
+June 2026 Assam dataset:
+
+- NumPy Isolation Forest anomaly detection.
+- Robust median/MAD statistical anomalies.
+- Mean, linear, and random-forest rainfall baselines.
+- MAE, RMSE, R², permutation importance, and uncertainty reporting.
+- Versioned `joblib` model artifacts.
+- Dashboard model-performance and feature-importance panels.
+
+The dataset is cross-sectional, not a time series. Forecasting is explicitly
+unavailable rather than fabricated. See [MODULE3.md](MODULE3.md).
+
+## Generative AI Assistant (Module 4)
+
+The assistant combines Ollama generation with read-only environmental tools and
+lexical RAG over local documentation. It retrieves real district statistics,
+ML anomalies, state summaries, and provenance instead of inventing numerical
+values. Missing or historical comparisons are returned as unavailable.
+
+See [MODULE4.md](MODULE4.md) and [API.md](API.md) for tool safety,
+prompt-injection protection, RAG design, fallback behavior, exercises, and
+interview questions.

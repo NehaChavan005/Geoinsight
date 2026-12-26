@@ -6,6 +6,9 @@ import MonthPicker from './MonthPicker';
 export default function ControlBar({
   district,
   setDistrict,
+  stateId,
+  setStateId,
+  setStateName,
   month,
   setMonth,
   onGenerate,
@@ -25,7 +28,14 @@ export default function ControlBar({
       transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
       className={`relative z-[99999] overflow-visible rounded-2xl p-3.5 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 ${glassPanel}`}
     >
-      <DistrictPicker value={district} onChange={setDistrict} isLightMode={isLightMode} />
+      <DistrictPicker
+        value={district}
+        onChange={setDistrict}
+        stateId={stateId}
+        onStateChange={setStateId}
+        onStateNameChange={setStateName}
+        isLightMode={isLightMode}
+      />
 
       <div className={`hidden sm:block w-px self-stretch ${divider}`} />
 

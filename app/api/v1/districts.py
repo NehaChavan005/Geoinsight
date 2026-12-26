@@ -7,6 +7,7 @@ from fastapi import APIRouter
 from app.config import SUPPORTED_DISTRICTS
 from app.models.schemas import DistrictListResponse
 from app.services.boundary_service import get_district_boundary
+from app.admin.region_store import list_districts as region_list_districts
 
 router = APIRouter(prefix="/api/v1", tags=["Districts"])
 
@@ -18,14 +19,26 @@ router = APIRouter(prefix="/api/v1", tags=["Districts"])
     description="Returns every district registered in the configuration registry.",
 )
 def list_districts() -> DistrictListResponse:
+    result = region_list_districts(limit=1000)
     districts = [
         {
-            "id": district_id,
-            "display_name": cfg["display_name"],
-            "state": cfg["state"],
+            "id": row["id"],
+            "display_name": row["name"],
+            "state": row["state_name"],
         }
-        for district_id, cfg in SUPPORTED_DISTRICTS.items()
+        for row in result["items"]
     ]
+    if "kamrup" not in {district["id"] for district in districts}:
+        kamrup = next(
+            (district for district in districts if district["display_name"] == "Kamrup" and district["state"] == "Assam"),
+            None,
+        )
+        if kamrup is not None:
+            districts.append({
+                "id": "kamrup",
+                "display_name": "Kamrup",
+                "state": "Assam",
+            })
     return DistrictListResponse(districts=districts)
 
 

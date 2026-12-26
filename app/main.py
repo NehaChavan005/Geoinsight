@@ -13,7 +13,10 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from app.api.v1 import districts, environment, insight, layers
+from app.api.v1 import districts, environment, insight, layers, regions, environmental, ml, assistant
+from collections import defaultdict, deque
+from time import monotonic
+from starlette.middleware.base import BaseHTTPMiddleware
 from app.exceptions import (
     DataNotFoundError,
     DistrictNotFoundError,
@@ -27,6 +30,36 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s %(levelname)s %(name)s %(message)s",
 )
+
+
+class AssistantRateLimitMiddleware(BaseHTTPMiddleware):
+    """Simple in-process rate limit for assistant requests."""
+
+    def __init__(self, app):
+        super().__init__(app)
+        self.requests = defaultdict(deque)
+        self.limit = 30
+        self.window_seconds = 60
+
+    async def dispatch(self, request: Request, call_next):
+        if request.url.path.startswith("/api/v1/assistant"):
+            client = request.client.host if request.client else "unknown"
+            now = monotonic()
+            timestamps = self.requests[client]
+            while timestamps and now - timestamps[0] >= self.window_seconds:
+                timestamps.popleft()
+            if len(timestamps) >= self.limit:
+                return JSONResponse(
+                    status_code=429,
+                    content={
+                        "error": {
+                            "code": "ASSISTANT_RATE_LIMITED",
+                            "message": "Too many assistant requests. Try again later.",
+                        }
+                    },
+                )
+            timestamps.append(now)
+        return await call_next(request)
 
 app = FastAPI(
     title="GeoInsight API",
@@ -141,10 +174,16 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.add_middleware(AssistantRateLimitMiddleware)
+
 app.include_router(districts.router)
 app.include_router(environment.router)
 app.include_router(layers.router)
 app.include_router(insight.router)
+app.include_router(regions.router)
+app.include_router(environmental.router)
+app.include_router(ml.router)
+app.include_router(assistant.router)
 
 
 @app.get(

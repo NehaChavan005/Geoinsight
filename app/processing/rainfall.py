@@ -19,6 +19,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import numpy as np
+
 from app.processing.zonal_stats import zonal_mean
 
 MONTHLY_RAINFALL_DEFINITION = (
@@ -67,3 +69,61 @@ def calculate_monthly_rainfall(
     print(MONTHLY_RAINFALL_DEFINITION)
 
     return float(mean_mm)
+
+
+def calculate_rainfall_period(
+    rainfall_paths: list[str | Path],
+    boundary_path: str | Path,
+    period: str = "custom",
+) -> dict:
+    """Calculate a monthly or multi-month rainfall statistic.
+
+    For monthly rasters, summing district mean depths is the correct period
+    total only when each raster represents one valid calendar month. The
+    returned ``period_mean_mm`` is the mean of per-raster zonal means.
+    """
+    if not rainfall_paths:
+        raise ValueError("At least one rainfall raster is required.")
+
+    monthly_totals = []
+    for rainfall_path in rainfall_paths:
+        monthly_totals.append(
+            calculate_monthly_rainfall(rainfall_path, boundary_path)
+        )
+    return {
+        "period": period,
+        "monthly_values_mm": monthly_totals,
+        "period_total_mm": float(sum(monthly_totals)),
+        "period_mean_mm": float(np.mean(monthly_totals)),
+        "source": "CHIRPS",
+    }
+
+
+def calculate_rainfall_anomaly(
+    current_mm: float,
+    climatology_mm: float,
+) -> dict:
+    """Return absolute and percentage rainfall anomalies.
+
+    Missing values are represented by ``None``. No climatology is invented:
+    both inputs must be supplied from real data.
+    """
+    if current_mm is None or climatology_mm is None:
+        return {
+            "absolute_anomaly_mm": None,
+            "percentage_anomaly": None,
+            "status": "missing",
+        }
+    if float(climatology_mm) == 0.0:
+        return {
+            "absolute_anomaly_mm": float(current_mm) - 0.0,
+            "percentage_anomaly": None,
+            "status": "baseline_zero",
+        }
+    absolute = float(current_mm) - float(climatology_mm)
+    percentage = absolute / float(climatology_mm) * 100.0
+    return {
+        "absolute_anomaly_mm": absolute,
+        "percentage_anomaly": percentage,
+        "status": "wet" if absolute > 0 else "dry" if absolute < 0 else "normal",
+    }

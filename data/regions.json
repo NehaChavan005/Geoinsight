@@ -1,0 +1,5391 @@
+{
+  "country": {
+    "id": "IND",
+    "name": "India",
+    "iso_code": "IN"
+  },
+  "states": [
+    {
+      "id": "IN-AR",
+      "iso_code": "AR",
+      "name": "Arunachal Pradesh",
+      "administrative_type": "STATE",
+      "district_count": 16
+    },
+    {
+      "id": "IN-AS",
+      "iso_code": "AS",
+      "name": "Assam",
+      "administrative_type": "STATE",
+      "district_count": 27
+    },
+    {
+      "id": "IN-CH",
+      "iso_code": "CH",
+      "name": "Chandigarh",
+      "administrative_type": "UT",
+      "district_count": 1
+    },
+    {
+      "id": "IN-KA",
+      "iso_code": "KA",
+      "name": "Karnataka",
+      "administrative_type": "STATE",
+      "district_count": 30
+    },
+    {
+      "id": "IN-MN",
+      "iso_code": "MN",
+      "name": "Manipur",
+      "administrative_type": "STATE",
+      "district_count": 9
+    },
+    {
+      "id": "IN-ML",
+      "iso_code": "ML",
+      "name": "Meghalaya",
+      "administrative_type": "STATE",
+      "district_count": 7
+    },
+    {
+      "id": "IN-MZ",
+      "iso_code": "MZ",
+      "name": "Mizoram",
+      "administrative_type": "STATE",
+      "district_count": 8
+    },
+    {
+      "id": "IN-NL",
+      "iso_code": "NL",
+      "name": "Nagaland",
+      "administrative_type": "STATE",
+      "district_count": 11
+    },
+    {
+      "id": "IN-PB",
+      "iso_code": "PB",
+      "name": "Punjab",
+      "administrative_type": "STATE",
+      "district_count": 20
+    },
+    {
+      "id": "IN-RJ",
+      "iso_code": "RJ",
+      "name": "Rajasthan",
+      "administrative_type": "STATE",
+      "district_count": 33
+    },
+    {
+      "id": "IN-SK",
+      "iso_code": "SK",
+      "name": "Sikkim",
+      "administrative_type": "STATE",
+      "district_count": 4
+    },
+    {
+      "id": "IN-TR",
+      "iso_code": "TR",
+      "name": "Tripura",
+      "administrative_type": "STATE",
+      "district_count": 4
+    },
+    {
+      "id": "IN-UK",
+      "iso_code": "UK",
+      "name": "Uttarakhand",
+      "administrative_type": "STATE",
+      "district_count": 13
+    },
+    {
+      "id": "IN-TG",
+      "iso_code": "TG",
+      "name": "Telangana",
+      "administrative_type": "STATE",
+      "district_count": 0
+    },
+    {
+      "id": "IN-BR",
+      "iso_code": "BR",
+      "name": "Bihar",
+      "administrative_type": "STATE",
+      "district_count": 38
+    },
+    {
+      "id": "IN-KL",
+      "iso_code": "KL",
+      "name": "Kerala",
+      "administrative_type": "STATE",
+      "district_count": 14
+    },
+    {
+      "id": "IN-MP",
+      "iso_code": "MP",
+      "name": "Madhya Pradesh",
+      "administrative_type": "STATE",
+      "district_count": 50
+    },
+    {
+      "id": "IN-AN",
+      "iso_code": "AN",
+      "name": "Andaman & Nicobar",
+      "administrative_type": "UT",
+      "district_count": 3
+    },
+    {
+      "id": "IN-GJ",
+      "iso_code": "GJ",
+      "name": "Gujarat",
+      "administrative_type": "STATE",
+      "district_count": 26
+    },
+    {
+      "id": "IN-LD",
+      "iso_code": "LD",
+      "name": "Lakshadweep",
+      "administrative_type": "UT",
+      "district_count": 1
+    },
+    {
+      "id": "IN-OD",
+      "iso_code": "OD",
+      "name": "Odisha",
+      "administrative_type": "STATE",
+      "district_count": 30
+    },
+    {
+      "id": "IN-DH",
+      "iso_code": "DH",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "administrative_type": "UT",
+      "district_count": 3
+    },
+    {
+      "id": "IN-JK",
+      "iso_code": "JK",
+      "name": "Jammu & Kashmir",
+      "administrative_type": "UT",
+      "district_count": 23
+    },
+    {
+      "id": "IN-CT",
+      "iso_code": "CT",
+      "name": "Chhattisgarh",
+      "administrative_type": "STATE",
+      "district_count": 18
+    },
+    {
+      "id": "IN-DL",
+      "iso_code": "DL",
+      "name": "Delhi",
+      "administrative_type": "UT",
+      "district_count": 9
+    },
+    {
+      "id": "IN-GA",
+      "iso_code": "GA",
+      "name": "Goa",
+      "administrative_type": "STATE",
+      "district_count": 2
+    },
+    {
+      "id": "IN-HR",
+      "iso_code": "HR",
+      "name": "Haryana",
+      "administrative_type": "STATE",
+      "district_count": 21
+    },
+    {
+      "id": "IN-HP",
+      "iso_code": "HP",
+      "name": "Himachal Pradesh",
+      "administrative_type": "STATE",
+      "district_count": 12
+    },
+    {
+      "id": "IN-JH",
+      "iso_code": "JH",
+      "name": "Jharkhand",
+      "administrative_type": "STATE",
+      "district_count": 24
+    },
+    {
+      "id": "IN-TN",
+      "iso_code": "TN",
+      "name": "Tamil Nadu",
+      "administrative_type": "STATE",
+      "district_count": 32
+    },
+    {
+      "id": "IN-UP",
+      "iso_code": "UP",
+      "name": "Uttar Pradesh",
+      "administrative_type": "STATE",
+      "district_count": 71
+    },
+    {
+      "id": "IN-WB",
+      "iso_code": "WB",
+      "name": "West Bengal",
+      "administrative_type": "STATE",
+      "district_count": 19
+    },
+    {
+      "id": "IN-AP",
+      "iso_code": "AP",
+      "name": "Andhra Pradesh",
+      "administrative_type": "STATE",
+      "district_count": 23
+    },
+    {
+      "id": "IN-PY",
+      "iso_code": "PY",
+      "name": "Puducherry",
+      "administrative_type": "UT",
+      "district_count": 4
+    },
+    {
+      "id": "IN-MH",
+      "iso_code": "MH",
+      "name": "Maharashtra",
+      "administrative_type": "STATE",
+      "district_count": 35
+    },
+    {
+      "id": "IN-LA",
+      "iso_code": "LA",
+      "name": "Ladakh",
+      "administrative_type": "UT",
+      "district_count": 0
+    }
+  ],
+  "districts": [
+    {
+      "id": "IN-DIST-532",
+      "census_code": "532",
+      "name": "Adilabad",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-146",
+      "census_code": "146",
+      "name": "Agra",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-474",
+      "census_code": "474",
+      "name": "Ahmadabad",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-522",
+      "census_code": "522",
+      "name": "Ahmadnagar",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-283",
+      "census_code": "283",
+      "name": "Aizawl",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-119",
+      "census_code": "119",
+      "name": "Ajmer",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-501",
+      "census_code": "501",
+      "name": "Akola",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-598",
+      "census_code": "598",
+      "name": "Alappuzha",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-143",
+      "census_code": "143",
+      "name": "Aligarh",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-465",
+      "census_code": "465",
+      "name": "Alirajpur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-175",
+      "census_code": "175",
+      "name": "Allahabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-64",
+      "census_code": "64",
+      "name": "Almora",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-104",
+      "census_code": "104",
+      "name": "Alwar",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-70",
+      "census_code": "70",
+      "name": "Ambala",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-178",
+      "census_code": "178",
+      "name": "Ambedkar Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-503",
+      "census_code": "503",
+      "name": "Amravati",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-480",
+      "census_code": "480",
+      "name": "Amreli",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-49",
+      "census_code": "49",
+      "name": "Amritsar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-482",
+      "census_code": "482",
+      "name": "Anand",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-553",
+      "census_code": "553",
+      "name": "Anantapur",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-14",
+      "census_code": "14",
+      "name": "Anantnag",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-260",
+      "census_code": "260",
+      "name": "Anjaw",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-384",
+      "census_code": "384",
+      "name": "Anugul",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-461",
+      "census_code": "461",
+      "name": "Anuppur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-209",
+      "census_code": "209",
+      "name": "Araria",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-616",
+      "census_code": "616",
+      "name": "Ariyalur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-459",
+      "census_code": "459",
+      "name": "Ashoknagar",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-162",
+      "census_code": "162",
+      "name": "Auraiya",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-235",
+      "census_code": "235",
+      "name": "Aurangabad",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-515",
+      "census_code": "515",
+      "name": "Aurangabad",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-191",
+      "census_code": "191",
+      "name": "Azamgarh",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-2",
+      "census_code": "2",
+      "name": "Badgam",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-556",
+      "census_code": "556",
+      "name": "Bagalkot",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-63",
+      "census_code": "63",
+      "name": "Bageshwar",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-139",
+      "census_code": "139",
+      "name": "Baghpat",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-180",
+      "census_code": "180",
+      "name": "Bahraich",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-324",
+      "census_code": "324",
+      "name": "Baksa",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-457",
+      "census_code": "457",
+      "name": "Balaghat",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-393",
+      "census_code": "393",
+      "name": "Balangir",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-377",
+      "census_code": "377",
+      "name": "Baleshwar",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-193",
+      "census_code": "193",
+      "name": "Ballia",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-182",
+      "census_code": "182",
+      "name": "Balrampur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-469",
+      "census_code": "469",
+      "name": "Banas Kantha",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-170",
+      "census_code": "170",
+      "name": "Banda",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-9",
+      "census_code": "9",
+      "name": "Bandipore",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-583",
+      "census_code": "583",
+      "name": "Bangalore Rural",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-572",
+      "census_code": "572",
+      "name": "Bangalore",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-225",
+      "census_code": "225",
+      "name": "Banka",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-339",
+      "census_code": "339",
+      "name": "Bankura",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-125",
+      "census_code": "125",
+      "name": "Banswara",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-176",
+      "census_code": "176",
+      "name": "Bara Banki",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-370",
+      "census_code": "370",
+      "name": "Bargarh",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-8",
+      "census_code": "8",
+      "name": "Baramula",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-128",
+      "census_code": "128",
+      "name": "Baran",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-335",
+      "census_code": "335",
+      "name": "Barddhaman",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-150",
+      "census_code": "150",
+      "name": "Bareilly",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-115",
+      "census_code": "115",
+      "name": "Barmer",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-54",
+      "census_code": "54",
+      "name": "Barnala",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-303",
+      "census_code": "303",
+      "name": "Barpeta",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-441",
+      "census_code": "441",
+      "name": "Barwani",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-414",
+      "census_code": "414",
+      "name": "Bastar",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-185",
+      "census_code": "185",
+      "name": "Basti",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-46",
+      "census_code": "46",
+      "name": "Bathinda",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-391",
+      "census_code": "391",
+      "name": "Bauda",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-222",
+      "census_code": "222",
+      "name": "Begusarai",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-555",
+      "census_code": "555",
+      "name": "Belgaum",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-565",
+      "census_code": "565",
+      "name": "Bellary",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-447",
+      "census_code": "447",
+      "name": "Betul",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-378",
+      "census_code": "378",
+      "name": "Bhadrak",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-224",
+      "census_code": "224",
+      "name": "Bhagalpur",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-506",
+      "census_code": "506",
+      "name": "Bhandara",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-105",
+      "census_code": "105",
+      "name": "Bharatpur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-488",
+      "census_code": "488",
+      "name": "Bharuch",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-481",
+      "census_code": "481",
+      "name": "Bhavnagar",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-122",
+      "census_code": "122",
+      "name": "Bhilwara",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-420",
+      "census_code": "420",
+      "name": "Bhind",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-81",
+      "census_code": "81",
+      "name": "Bhiwani",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-231",
+      "census_code": "231",
+      "name": "Bhojpur",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-444",
+      "census_code": "444",
+      "name": "Bhopal",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-523",
+      "census_code": "523",
+      "name": "Bid",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-558",
+      "census_code": "558",
+      "name": "Bidar",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-417",
+      "census_code": "417",
+      "name": "Bijapur",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-557",
+      "census_code": "557",
+      "name": "Bijapur",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-134",
+      "census_code": "134",
+      "name": "Bijnor",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-101",
+      "census_code": "101",
+      "name": "Bikaner",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-406",
+      "census_code": "406",
+      "name": "Bilaspur",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-30",
+      "census_code": "30",
+      "name": "Bilaspur",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-334",
+      "census_code": "334",
+      "name": "Birbhum",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-275",
+      "census_code": "275",
+      "name": "Bishnupur",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-355",
+      "census_code": "355",
+      "name": "Bokaro",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-319",
+      "census_code": "319",
+      "name": "Bongaigaon",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-149",
+      "census_code": "149",
+      "name": "Budaun",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-142",
+      "census_code": "142",
+      "name": "Bulandshahr",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-500",
+      "census_code": "500",
+      "name": "Buldana",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-121",
+      "census_code": "121",
+      "name": "Bundi",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-467",
+      "census_code": "467",
+      "name": "Burhanpur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-232",
+      "census_code": "232",
+      "name": "Buxar",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-316",
+      "census_code": "316",
+      "name": "Cachar",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-95",
+      "census_code": "95",
+      "name": "Central",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-23",
+      "census_code": "23",
+      "name": "Chamba",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-57",
+      "census_code": "57",
+      "name": "Chamoli",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-65",
+      "census_code": "65",
+      "name": "Champawat",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-284",
+      "census_code": "284",
+      "name": "Champhai",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-578",
+      "census_code": "578",
+      "name": "Chamrajnagar",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-196",
+      "census_code": "196",
+      "name": "Chandauli",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-280",
+      "census_code": "280",
+      "name": "Chandel",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-55",
+      "census_code": "55",
+      "name": "Chandigarh",
+      "state_id": "IN-CH",
+      "state_name": "Chandigarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-509",
+      "census_code": "509",
+      "name": "Chandrapur",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-253",
+      "census_code": "253",
+      "name": "Changlang",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-347",
+      "census_code": "347",
+      "name": "Chatra",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-603",
+      "census_code": "603",
+      "name": "Chennai",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-425",
+      "census_code": "425",
+      "name": "Chhatarpur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-455",
+      "census_code": "455",
+      "name": "Chhindwara",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-582",
+      "census_code": "582",
+      "name": "Chikkaballapura",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-570",
+      "census_code": "570",
+      "name": "Chikmagalur",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-320",
+      "census_code": "320",
+      "name": "Chirang",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-566",
+      "census_code": "566",
+      "name": "Chitradurga",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-171",
+      "census_code": "171",
+      "name": "Chitrakoot",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-126",
+      "census_code": "126",
+      "name": "Chittaurgarh",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-554",
+      "census_code": "554",
+      "name": "Chittoor",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-274",
+      "census_code": "274",
+      "name": "Churachandpur",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-102",
+      "census_code": "102",
+      "name": "Churu",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-632",
+      "census_code": "632",
+      "name": "Coimbatore",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-617",
+      "census_code": "617",
+      "name": "Cuddalore",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-551",
+      "census_code": "551",
+      "name": "Y.s.r.",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-381",
+      "census_code": "381",
+      "name": "Cuttack",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-496",
+      "census_code": "496",
+      "name": "Dadra & Nagar Haveli",
+      "state_id": "IN-DH",
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-416",
+      "census_code": "416",
+      "name": "Dakshin Bastar Dantewada",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-331",
+      "census_code": "331",
+      "name": "Dakshin Dinajpur",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-575",
+      "census_code": "575",
+      "name": "Dakshina Kannada",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-495",
+      "census_code": "495",
+      "name": "Daman",
+      "state_id": "IN-DH",
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-428",
+      "census_code": "428",
+      "name": "Damoh",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-215",
+      "census_code": "215",
+      "name": "Darbhanga",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-327",
+      "census_code": "327",
+      "name": "Darjiling",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-325",
+      "census_code": "325",
+      "name": "Darrang",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-0",
+      "census_code": "0",
+      "name": "Data Not Available",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-422",
+      "census_code": "422",
+      "name": "Datia",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-567",
+      "census_code": "567",
+      "name": "Davanagere",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-373",
+      "census_code": "373",
+      "name": "Debagarh",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-60",
+      "census_code": "60",
+      "name": "Dehradun",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-350",
+      "census_code": "350",
+      "name": "Deoghar",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-190",
+      "census_code": "190",
+      "name": "Deoria",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-437",
+      "census_code": "437",
+      "name": "Dewas",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-291",
+      "census_code": "291",
+      "name": "Dhalai",
+      "state_id": "IN-TR",
+      "state_name": "Tripura",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-412",
+      "census_code": "412",
+      "name": "Dhamtari",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-354",
+      "census_code": "354",
+      "name": "Dhanbad",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-438",
+      "census_code": "438",
+      "name": "Dhar",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-630",
+      "census_code": "630",
+      "name": "Dharmapuri",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-562",
+      "census_code": "562",
+      "name": "Dharwad",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-106",
+      "census_code": "106",
+      "name": "Dhaulpur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-308",
+      "census_code": "308",
+      "name": "Dhemaji",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-383",
+      "census_code": "383",
+      "name": "Dhenkanal",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-301",
+      "census_code": "301",
+      "name": "Dhubri",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-498",
+      "census_code": "498",
+      "name": "Dhule",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-257",
+      "census_code": "257",
+      "name": "Dibang Valley",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-310",
+      "census_code": "310",
+      "name": "Dibrugarh",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-612",
+      "census_code": "612",
+      "name": "Dindigul",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-453",
+      "census_code": "453",
+      "name": "Dindori",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-494",
+      "census_code": "494",
+      "name": "Diu",
+      "state_id": "IN-DH",
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-16",
+      "census_code": "16",
+      "name": "Doda",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-485",
+      "census_code": "485",
+      "name": "Dohad",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-362",
+      "census_code": "362",
+      "name": "Dumka",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-124",
+      "census_code": "124",
+      "name": "Dungarpur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-409",
+      "census_code": "409",
+      "name": "Durg",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-265",
+      "census_code": "265",
+      "name": "Dimapur",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-93",
+      "census_code": "93",
+      "name": "East",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-244",
+      "census_code": "244",
+      "name": "East",
+      "state_id": "IN-SK",
+      "state_name": "Sikkim",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-294",
+      "census_code": "294",
+      "name": "East Garo Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-545",
+      "census_code": "545",
+      "name": "East Godavari",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-247",
+      "census_code": "247",
+      "name": "East Kameng",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-298",
+      "census_code": "298",
+      "name": "East Khasi Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-466",
+      "census_code": "466",
+      "name": "East Nimar",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-251",
+      "census_code": "251",
+      "name": "East Siang",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-595",
+      "census_code": "595",
+      "name": "Ernakulam",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-610",
+      "census_code": "610",
+      "name": "Erode",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-201",
+      "census_code": "201",
+      "name": "Etah",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-161",
+      "census_code": "161",
+      "name": "Etawah",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-177",
+      "census_code": "177",
+      "name": "Faizabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-88",
+      "census_code": "88",
+      "name": "Faridabad",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-45",
+      "census_code": "45",
+      "name": "Faridkot",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-159",
+      "census_code": "159",
+      "name": "Farrukhabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-78",
+      "census_code": "78",
+      "name": "Fatehabad",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-40",
+      "census_code": "40",
+      "name": "Fatehgarh Sahib",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-172",
+      "census_code": "172",
+      "name": "Fatehpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-147",
+      "census_code": "147",
+      "name": "Firozabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-43",
+      "census_code": "43",
+      "name": "Firozpur",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-561",
+      "census_code": "561",
+      "name": "Gadag",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-389",
+      "census_code": "389",
+      "name": "Gajapati",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-11",
+      "census_code": "11",
+      "name": "Ganderbal",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-473",
+      "census_code": "473",
+      "name": "Gandhinagar",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-99",
+      "census_code": "99",
+      "name": "Ganganagar",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-388",
+      "census_code": "388",
+      "name": "Ganjam",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-508",
+      "census_code": "508",
+      "name": "Garhchiroli",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-346",
+      "census_code": "346",
+      "name": "Garhwa",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-61",
+      "census_code": "61",
+      "name": "Garhwal",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-141",
+      "census_code": "141",
+      "name": "Gautam Buddha Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-236",
+      "census_code": "236",
+      "name": "Gaya",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-140",
+      "census_code": "140",
+      "name": "Ghaziabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-195",
+      "census_code": "195",
+      "name": "Ghazipur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-349",
+      "census_code": "349",
+      "name": "Giridih",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-302",
+      "census_code": "302",
+      "name": "Goalpara",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-351",
+      "census_code": "351",
+      "name": "Godda",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-313",
+      "census_code": "313",
+      "name": "Golaghat",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-183",
+      "census_code": "183",
+      "name": "Gonda",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-507",
+      "census_code": "507",
+      "name": "Gondiya",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-217",
+      "census_code": "217",
+      "name": "Gopalganj",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-188",
+      "census_code": "188",
+      "name": "Gorakhpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-579",
+      "census_code": "579",
+      "name": "Gulbarga",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-366",
+      "census_code": "366",
+      "name": "Gumla",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-458",
+      "census_code": "458",
+      "name": "Guna",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-548",
+      "census_code": "548",
+      "name": "Guntur",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-35",
+      "census_code": "35",
+      "name": "Gurdaspur",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-86",
+      "census_code": "86",
+      "name": "Gurgaon",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-421",
+      "census_code": "421",
+      "name": "Gwalior",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-318",
+      "census_code": "318",
+      "name": "Hailakandi",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-28",
+      "census_code": "28",
+      "name": "Hamirpur",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-168",
+      "census_code": "168",
+      "name": "Hamirpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-100",
+      "census_code": "100",
+      "name": "Hanumangarh",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-341",
+      "census_code": "341",
+      "name": "Haora",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-448",
+      "census_code": "448",
+      "name": "Harda",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-155",
+      "census_code": "155",
+      "name": "Hardoi",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-68",
+      "census_code": "68",
+      "name": "Hardwar",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-574",
+      "census_code": "574",
+      "name": "Hassan",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-144",
+      "census_code": "144",
+      "name": "Mahamaya Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-564",
+      "census_code": "564",
+      "name": "Haveri",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-360",
+      "census_code": "360",
+      "name": "Hazaribagh",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-512",
+      "census_code": "512",
+      "name": "Hingoli",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-80",
+      "census_code": "80",
+      "name": "Hisar",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-449",
+      "census_code": "449",
+      "name": "Hoshangabad",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-38",
+      "census_code": "38",
+      "name": "Hoshiarpur",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-338",
+      "census_code": "338",
+      "name": "Hugli",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-536",
+      "census_code": "536",
+      "name": "Hyderabad",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-596",
+      "census_code": "596",
+      "name": "Idukki",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-278",
+      "census_code": "278",
+      "name": "Imphal East",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-277",
+      "census_code": "277",
+      "name": "Imphal West",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-439",
+      "census_code": "439",
+      "name": "Indore",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-451",
+      "census_code": "451",
+      "name": "Jabalpur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-380",
+      "census_code": "380",
+      "name": "Jagatsinghapur",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-299",
+      "census_code": "299",
+      "name": "Jaintia Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-110",
+      "census_code": "110",
+      "name": "Jaipur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-114",
+      "census_code": "114",
+      "name": "Jaisalmer",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-382",
+      "census_code": "382",
+      "name": "Jajapur",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-37",
+      "census_code": "37",
+      "name": "Jalandhar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-165",
+      "census_code": "165",
+      "name": "Jalaun",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-499",
+      "census_code": "499",
+      "name": "Jalgaon",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-514",
+      "census_code": "514",
+      "name": "Jalna",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-116",
+      "census_code": "116",
+      "name": "Jalor",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-328",
+      "census_code": "328",
+      "name": "Jalpaiguri",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-21",
+      "census_code": "21",
+      "name": "Jammu",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-477",
+      "census_code": "477",
+      "name": "Jamnagar",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-363",
+      "census_code": "363",
+      "name": "Jamtara",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-238",
+      "census_code": "238",
+      "name": "Jamui",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-405",
+      "census_code": "405",
+      "name": "Janjgir-champa",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-402",
+      "census_code": "402",
+      "name": "Jashpur",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-194",
+      "census_code": "194",
+      "name": "Jaunpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-464",
+      "census_code": "464",
+      "name": "Jhabua",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-83",
+      "census_code": "83",
+      "name": "Jhajjar",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-129",
+      "census_code": "129",
+      "name": "Jhalawar",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-166",
+      "census_code": "166",
+      "name": "Jhansi",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-371",
+      "census_code": "371",
+      "name": "Jharsuguda",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-103",
+      "census_code": "103",
+      "name": "Jhunjhunun",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-113",
+      "census_code": "113",
+      "name": "Jodhpur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-312",
+      "census_code": "312",
+      "name": "Jorhat",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-479",
+      "census_code": "479",
+      "name": "Junagadh",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-137",
+      "census_code": "137",
+      "name": "Jyotiba Phule Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-468",
+      "census_code": "468",
+      "name": "Kachchh",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-233",
+      "census_code": "233",
+      "name": "Kaimur (bhabua)",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-73",
+      "census_code": "73",
+      "name": "Kaithal",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-395",
+      "census_code": "395",
+      "name": "Kalahandi",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-321",
+      "census_code": "321",
+      "name": "Kamrup",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-322",
+      "census_code": "322",
+      "name": "Kamrup Metropolitan",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-604",
+      "census_code": "604",
+      "name": "Kancheepuram",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-390",
+      "census_code": "390",
+      "name": "Kandhamal",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-24",
+      "census_code": "24",
+      "name": "Kangra",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-413",
+      "census_code": "413",
+      "name": "Uttar Bastar Kanker",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-160",
+      "census_code": "160",
+      "name": "Kannauj",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-629",
+      "census_code": "629",
+      "name": "Kanniyakumari",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-589",
+      "census_code": "589",
+      "name": "Kannur",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-163",
+      "census_code": "163",
+      "name": "Kanpur Dehat",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-164",
+      "census_code": "164",
+      "name": "Kanpur Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-202",
+      "census_code": "202",
+      "name": "Kansiram Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-36",
+      "census_code": "36",
+      "name": "Kapurthala",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-314",
+      "census_code": "314",
+      "name": "Karbi Anglong",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-4",
+      "census_code": "4",
+      "name": "Kargil",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-317",
+      "census_code": "317",
+      "name": "Karimganj",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-534",
+      "census_code": "534",
+      "name": "Karimnagar",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-74",
+      "census_code": "74",
+      "name": "Karnal",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-613",
+      "census_code": "613",
+      "name": "Karur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-588",
+      "census_code": "588",
+      "name": "Kasaragod",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-7",
+      "census_code": "7",
+      "name": "Kathua",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-212",
+      "census_code": "212",
+      "name": "Katihar",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-450",
+      "census_code": "450",
+      "name": "Katni",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-174",
+      "census_code": "174",
+      "name": "Kaushambi",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-379",
+      "census_code": "379",
+      "name": "Kendrapara",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-375",
+      "census_code": "375",
+      "name": "Kendujhar",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-223",
+      "census_code": "223",
+      "name": "Khagaria",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-541",
+      "census_code": "541",
+      "name": "Khammam",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-483",
+      "census_code": "483",
+      "name": "Kheda",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-153",
+      "census_code": "153",
+      "name": "Kheri",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-386",
+      "census_code": "386",
+      "name": "Khordha",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-365",
+      "census_code": "365",
+      "name": "Khunti",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-34",
+      "census_code": "34",
+      "name": "Kinnaur",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-269",
+      "census_code": "269",
+      "name": "Kiphire",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-210",
+      "census_code": "210",
+      "name": "Kishanganj",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-18",
+      "census_code": "18",
+      "name": "Kishtwar",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-329",
+      "census_code": "329",
+      "name": "Koch Bihar",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-576",
+      "census_code": "576",
+      "name": "Kodagu",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-348",
+      "census_code": "348",
+      "name": "Kodarma",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-270",
+      "census_code": "270",
+      "name": "Kohima",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-300",
+      "census_code": "300",
+      "name": "Kokrajhar",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-581",
+      "census_code": "581",
+      "name": "Kolar",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-282",
+      "census_code": "282",
+      "name": "Kolasib",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-530",
+      "census_code": "530",
+      "name": "Kolhapur",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-342",
+      "census_code": "342",
+      "name": "Kolkata",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-600",
+      "census_code": "600",
+      "name": "Kollam",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-560",
+      "census_code": "560",
+      "name": "Koppal",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-398",
+      "census_code": "398",
+      "name": "Koraput",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-404",
+      "census_code": "404",
+      "name": "Korba",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-400",
+      "census_code": "400",
+      "name": "Koriya",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-127",
+      "census_code": "127",
+      "name": "Kota",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-597",
+      "census_code": "597",
+      "name": "Kottayam",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-591",
+      "census_code": "591",
+      "name": "Kozhikode",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-547",
+      "census_code": "547",
+      "name": "Krishna",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-631",
+      "census_code": "631",
+      "name": "Krishnagiri",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-15",
+      "census_code": "15",
+      "name": "Kulgam",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-26",
+      "census_code": "26",
+      "name": "Kullu",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-1",
+      "census_code": "1",
+      "name": "Kupwara",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-552",
+      "census_code": "552",
+      "name": "Kurnool",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-72",
+      "census_code": "72",
+      "name": "Kurukshetra",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-256",
+      "census_code": "256",
+      "name": "Kurung Kumey",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-189",
+      "census_code": "189",
+      "name": "Kushinagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-25",
+      "census_code": "25",
+      "name": "Lahul & Spiti",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-307",
+      "census_code": "307",
+      "name": "Lakhimpur",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-227",
+      "census_code": "227",
+      "name": "Lakhisarai",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-167",
+      "census_code": "167",
+      "name": "Lalitpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-359",
+      "census_code": "359",
+      "name": "Latehar",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-524",
+      "census_code": "524",
+      "name": "Latur",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-287",
+      "census_code": "287",
+      "name": "Lawangtlai",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-3",
+      "census_code": "3",
+      "name": "Leh (ladakh)",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-356",
+      "census_code": "356",
+      "name": "Lohardaga",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-259",
+      "census_code": "259",
+      "name": "Lohit",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-268",
+      "census_code": "268",
+      "name": "Longleng",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-258",
+      "census_code": "258",
+      "name": "Lower Dibang Valley",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-255",
+      "census_code": "255",
+      "name": "Lower Subansiri",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-157",
+      "census_code": "157",
+      "name": "Lucknow",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-41",
+      "census_code": "41",
+      "name": "Ludhiana",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-286",
+      "census_code": "286",
+      "name": "Lunglei",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-213",
+      "census_code": "213",
+      "name": "Madhepura",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-207",
+      "census_code": "207",
+      "name": "Madhubani",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-623",
+      "census_code": "623",
+      "name": "Madurai",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-187",
+      "census_code": "187",
+      "name": "Maharajganj",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-411",
+      "census_code": "411",
+      "name": "Mahasamund",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-538",
+      "census_code": "538",
+      "name": "Mahbubnagar",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-636",
+      "census_code": "636",
+      "name": "Mahe",
+      "state_id": "IN-PY",
+      "state_name": "Puducherry",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-84",
+      "census_code": "84",
+      "name": "Mahendragarh",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-471",
+      "census_code": "471",
+      "name": "Mahesana",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-169",
+      "census_code": "169",
+      "name": "Mahoba",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-148",
+      "census_code": "148",
+      "name": "Mainpuri",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-592",
+      "census_code": "592",
+      "name": "Malappuram",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-332",
+      "census_code": "332",
+      "name": "Maldah",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-399",
+      "census_code": "399",
+      "name": "Malkangiri",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-281",
+      "census_code": "281",
+      "name": "Mamit",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-27",
+      "census_code": "27",
+      "name": "Mandi",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-454",
+      "census_code": "454",
+      "name": "Mandla",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-433",
+      "census_code": "433",
+      "name": "Mandsaur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-573",
+      "census_code": "573",
+      "name": "Mandya",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-47",
+      "census_code": "47",
+      "name": "Mansa",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-304",
+      "census_code": "304",
+      "name": "Marigaon",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-145",
+      "census_code": "145",
+      "name": "Mathura",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-192",
+      "census_code": "192",
+      "name": "Mau",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-376",
+      "census_code": "376",
+      "name": "Mayurbhanj",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-535",
+      "census_code": "535",
+      "name": "Medak",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-138",
+      "census_code": "138",
+      "name": "Meerut",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-87",
+      "census_code": "87",
+      "name": "Mewat",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-199",
+      "census_code": "199",
+      "name": "Mirzapur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-42",
+      "census_code": "42",
+      "name": "Moga",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-262",
+      "census_code": "262",
+      "name": "Mokokchung",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-261",
+      "census_code": "261",
+      "name": "Mon",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-135",
+      "census_code": "135",
+      "name": "Moradabad",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-419",
+      "census_code": "419",
+      "name": "Morena",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-44",
+      "census_code": "44",
+      "name": "Muktsar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-519",
+      "census_code": "519",
+      "name": "Mumbai",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-518",
+      "census_code": "518",
+      "name": "Mumbai Suburban",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-226",
+      "census_code": "226",
+      "name": "Munger",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-333",
+      "census_code": "333",
+      "name": "Murshidabad",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-133",
+      "census_code": "133",
+      "name": "Muzaffarnagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-216",
+      "census_code": "216",
+      "name": "Muzaffarpur",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-577",
+      "census_code": "577",
+      "name": "Mysore",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-397",
+      "census_code": "397",
+      "name": "Nabarangapur",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-336",
+      "census_code": "336",
+      "name": "Nadia",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-305",
+      "census_code": "305",
+      "name": "Nagaon",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-112",
+      "census_code": "112",
+      "name": "Nagaur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-505",
+      "census_code": "505",
+      "name": "Nagpur",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-66",
+      "census_code": "66",
+      "name": "Nainital",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-229",
+      "census_code": "229",
+      "name": "Nalanda",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-323",
+      "census_code": "323",
+      "name": "Nalbari",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-539",
+      "census_code": "539",
+      "name": "Nalgonda",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-609",
+      "census_code": "609",
+      "name": "Namakkal",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-511",
+      "census_code": "511",
+      "name": "Nanded",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-497",
+      "census_code": "497",
+      "name": "Nandurbar",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-415",
+      "census_code": "415",
+      "name": "Narayanpur",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-487",
+      "census_code": "487",
+      "name": "Narmada",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-452",
+      "census_code": "452",
+      "name": "Narsimhapur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-516",
+      "census_code": "516",
+      "name": "Nashik",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-490",
+      "census_code": "490",
+      "name": "Navsari",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-237",
+      "census_code": "237",
+      "name": "Nawada",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-385",
+      "census_code": "385",
+      "name": "Nayagarh",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-432",
+      "census_code": "432",
+      "name": "Neemuch",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-550",
+      "census_code": "550",
+      "name": "Sri Potti Sriramulu Nellore",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-94",
+      "census_code": "94",
+      "name": "New Delhi",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-533",
+      "census_code": "533",
+      "name": "Nizamabad",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-91",
+      "census_code": "91",
+      "name": "North",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-241",
+      "census_code": "241",
+      "name": "North",
+      "state_id": "IN-SK",
+      "state_name": "Sikkim",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-337",
+      "census_code": "337",
+      "name": "North 24 Parganas",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-315",
+      "census_code": "315",
+      "name": "Dima Hasao",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-92",
+      "census_code": "92",
+      "name": "North East",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-585",
+      "census_code": "585",
+      "name": "North Goa",
+      "state_id": "IN-GA",
+      "state_name": "Goa",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-292",
+      "census_code": "292",
+      "name": "North Tripura",
+      "state_id": "IN-TR",
+      "state_name": "Tripura",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-90",
+      "census_code": "90",
+      "name": "North West",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-394",
+      "census_code": "394",
+      "name": "Nuapada",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-525",
+      "census_code": "525",
+      "name": "Osmanabad",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-353",
+      "census_code": "353",
+      "name": "Pakur",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-593",
+      "census_code": "593",
+      "name": "Palakkad",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-358",
+      "census_code": "358",
+      "name": "Palamu",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-118",
+      "census_code": "118",
+      "name": "Pali",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-89",
+      "census_code": "89",
+      "name": "Palwal",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-484",
+      "census_code": "484",
+      "name": "Panch Mahals",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-69",
+      "census_code": "69",
+      "name": "Panchkula",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-75",
+      "census_code": "75",
+      "name": "Panipat",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-426",
+      "census_code": "426",
+      "name": "Panna",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-248",
+      "census_code": "248",
+      "name": "Papum Pare",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-513",
+      "census_code": "513",
+      "name": "Parbhani",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-203",
+      "census_code": "203",
+      "name": "Pashchim Champaran",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-344",
+      "census_code": "344",
+      "name": "Pashchim Medinipur",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-368",
+      "census_code": "368",
+      "name": "Pashchimi Singhbhum",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-470",
+      "census_code": "470",
+      "name": "Patan",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-599",
+      "census_code": "599",
+      "name": "Pathanamthitta",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-48",
+      "census_code": "48",
+      "name": "Patiala",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-230",
+      "census_code": "230",
+      "name": "Patna",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-615",
+      "census_code": "615",
+      "name": "Perambalur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-271",
+      "census_code": "271",
+      "name": "Peren",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-266",
+      "census_code": "266",
+      "name": "Phek",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-151",
+      "census_code": "151",
+      "name": "Pilibhit",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-62",
+      "census_code": "62",
+      "name": "Pithoragarh",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-478",
+      "census_code": "478",
+      "name": "Porbandar",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-549",
+      "census_code": "549",
+      "name": "Prakasam",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-131",
+      "census_code": "131",
+      "name": "Pratapgarh",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-173",
+      "census_code": "173",
+      "name": "Pratapgarh",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-621",
+      "census_code": "621",
+      "name": "Pudukkottai",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-12",
+      "census_code": "12",
+      "name": "Pulwama",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-5",
+      "census_code": "5",
+      "name": "Punch",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-521",
+      "census_code": "521",
+      "name": "Pune",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-204",
+      "census_code": "204",
+      "name": "Purba Champaran",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-345",
+      "census_code": "345",
+      "name": "Purba Medinipur",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-357",
+      "census_code": "357",
+      "name": "Purbi Singhbhum",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-387",
+      "census_code": "387",
+      "name": "Puri",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-211",
+      "census_code": "211",
+      "name": "Purnia",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-340",
+      "census_code": "340",
+      "name": "Puruliya",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-158",
+      "census_code": "158",
+      "name": "Rae Bareli",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-559",
+      "census_code": "559",
+      "name": "Raichur",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-403",
+      "census_code": "403",
+      "name": "Raigarh",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-520",
+      "census_code": "520",
+      "name": "Raigarh",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-410",
+      "census_code": "410",
+      "name": "Raipur",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-446",
+      "census_code": "446",
+      "name": "Raisen",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-6",
+      "census_code": "6",
+      "name": "Rajouri",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-442",
+      "census_code": "442",
+      "name": "Rajgarh",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-476",
+      "census_code": "476",
+      "name": "Rajkot",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-408",
+      "census_code": "408",
+      "name": "Rajnandgaon",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-123",
+      "census_code": "123",
+      "name": "Rajsamand",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-584",
+      "census_code": "584",
+      "name": "Ramanagara",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-626",
+      "census_code": "626",
+      "name": "Ramanathapuram",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-17",
+      "census_code": "17",
+      "name": "Ramban",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-361",
+      "census_code": "361",
+      "name": "Ramgarh",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-136",
+      "census_code": "136",
+      "name": "Rampur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-364",
+      "census_code": "364",
+      "name": "Ranchi",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-537",
+      "census_code": "537",
+      "name": "Rangareddy",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-434",
+      "census_code": "434",
+      "name": "Ratlam",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-528",
+      "census_code": "528",
+      "name": "Ratnagiri",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-396",
+      "census_code": "396",
+      "name": "Rayagada",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-20",
+      "census_code": "20",
+      "name": "Reasi",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-430",
+      "census_code": "430",
+      "name": "Rewa",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-85",
+      "census_code": "85",
+      "name": "Rewari",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-297",
+      "census_code": "297",
+      "name": "Ri Bhoi",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-82",
+      "census_code": "82",
+      "name": "Rohtak",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-234",
+      "census_code": "234",
+      "name": "Rohtas",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-58",
+      "census_code": "58",
+      "name": "Rudraprayag",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-51",
+      "census_code": "51",
+      "name": "Rupnagar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-472",
+      "census_code": "472",
+      "name": "Sabar Kantha",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-427",
+      "census_code": "427",
+      "name": "Sagar",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-132",
+      "census_code": "132",
+      "name": "Saharanpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-214",
+      "census_code": "214",
+      "name": "Saharsa",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-352",
+      "census_code": "352",
+      "name": "Sahibganj",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-52",
+      "census_code": "52",
+      "name": "Sahibzada Ajit Singh Nagar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-288",
+      "census_code": "288",
+      "name": "Saiha",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-608",
+      "census_code": "608",
+      "name": "Salem",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-221",
+      "census_code": "221",
+      "name": "Samastipur",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-22",
+      "census_code": "22",
+      "name": "Samba",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-372",
+      "census_code": "372",
+      "name": "Sambalpur",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-531",
+      "census_code": "531",
+      "name": "Sangli",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-53",
+      "census_code": "53",
+      "name": "Sangrur",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-186",
+      "census_code": "186",
+      "name": "Sant Kabir Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-198",
+      "census_code": "198",
+      "name": "Sant Ravi Das Nagar(bhadohi)",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-369",
+      "census_code": "369",
+      "name": "Saraikela-kharsawan",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-219",
+      "census_code": "219",
+      "name": "Saran (chhapra)",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-527",
+      "census_code": "527",
+      "name": "Satara",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-429",
+      "census_code": "429",
+      "name": "Satna",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-445",
+      "census_code": "445",
+      "name": "Sehore",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-272",
+      "census_code": "272",
+      "name": "Senapati",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-456",
+      "census_code": "456",
+      "name": "Seoni",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-285",
+      "census_code": "285",
+      "name": "Serchhip",
+      "state_id": "IN-MZ",
+      "state_name": "Mizoram",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-460",
+      "census_code": "460",
+      "name": "Shahdol",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-39",
+      "census_code": "39",
+      "name": "Shahid Bhagat Singh Nagar",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-152",
+      "census_code": "152",
+      "name": "Shahjahanpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-436",
+      "census_code": "436",
+      "name": "Shajapur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-228",
+      "census_code": "228",
+      "name": "Sheikhpura",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-205",
+      "census_code": "205",
+      "name": "Sheohar",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-418",
+      "census_code": "418",
+      "name": "Sheopur",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-33",
+      "census_code": "33",
+      "name": "Shimla",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-568",
+      "census_code": "568",
+      "name": "Shimoga",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-423",
+      "census_code": "423",
+      "name": "Shivpuri",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-181",
+      "census_code": "181",
+      "name": "Shrawasti",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-13",
+      "census_code": "13",
+      "name": "Shupiyan",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-311",
+      "census_code": "311",
+      "name": "Sivasagar",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-184",
+      "census_code": "184",
+      "name": "Siddharth Nagar",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-462",
+      "census_code": "462",
+      "name": "Sidhi",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-111",
+      "census_code": "111",
+      "name": "Sikar",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-367",
+      "census_code": "367",
+      "name": "Simdega",
+      "state_id": "IN-JH",
+      "state_name": "Jharkhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-529",
+      "census_code": "529",
+      "name": "Sindhudurg",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-463",
+      "census_code": "463",
+      "name": "Singrauli",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-32",
+      "census_code": "32",
+      "name": "Sirmaur",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-117",
+      "census_code": "117",
+      "name": "Sirohi",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-79",
+      "census_code": "79",
+      "name": "Sirsa",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-206",
+      "census_code": "206",
+      "name": "Sitamarhi",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-154",
+      "census_code": "154",
+      "name": "Sitapur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-622",
+      "census_code": "622",
+      "name": "Sivaganga",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-218",
+      "census_code": "218",
+      "name": "Siwan",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-31",
+      "census_code": "31",
+      "name": "Solan",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-526",
+      "census_code": "526",
+      "name": "Solapur",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-392",
+      "census_code": "392",
+      "name": "Subarnapur",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-200",
+      "census_code": "200",
+      "name": "Sonbhadra",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-76",
+      "census_code": "76",
+      "name": "Sonipat",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-306",
+      "census_code": "306",
+      "name": "Sonitpur",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-98",
+      "census_code": "98",
+      "name": "South",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-243",
+      "census_code": "243",
+      "name": "South",
+      "state_id": "IN-SK",
+      "state_name": "Sikkim",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-343",
+      "census_code": "343",
+      "name": "South 24 Parganas",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-295",
+      "census_code": "295",
+      "name": "South Garo Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-586",
+      "census_code": "586",
+      "name": "South Goa",
+      "state_id": "IN-GA",
+      "state_name": "Goa",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-290",
+      "census_code": "290",
+      "name": "South Tripura",
+      "state_id": "IN-TR",
+      "state_name": "Tripura",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-97",
+      "census_code": "97",
+      "name": "South West",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-542",
+      "census_code": "542",
+      "name": "Srikakulam",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-10",
+      "census_code": "10",
+      "name": "Srinagar",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-179",
+      "census_code": "179",
+      "name": "Sultanpur",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-374",
+      "census_code": "374",
+      "name": "Sundargarh",
+      "state_id": "IN-OD",
+      "state_name": "Odisha",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-208",
+      "census_code": "208",
+      "name": "Supaul",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-492",
+      "census_code": "492",
+      "name": "Surat",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-475",
+      "census_code": "475",
+      "name": "Surendranagar",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-401",
+      "census_code": "401",
+      "name": "Surguja",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-273",
+      "census_code": "273",
+      "name": "Tamenglong",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-50",
+      "census_code": "50",
+      "name": "Tarn Taran",
+      "state_id": "IN-PB",
+      "state_name": "Punjab",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-245",
+      "census_code": "245",
+      "name": "Tawang",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-59",
+      "census_code": "59",
+      "name": "Tehri Garhwal",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-517",
+      "census_code": "517",
+      "name": "Thane",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-620",
+      "census_code": "620",
+      "name": "Thanjavur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-489",
+      "census_code": "489",
+      "name": "The Dangs",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-611",
+      "census_code": "611",
+      "name": "The Nilgiris",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-624",
+      "census_code": "624",
+      "name": "Theni",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-602",
+      "census_code": "602",
+      "name": "Thiruvallur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-601",
+      "census_code": "601",
+      "name": "Thiruvananthapuram",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-619",
+      "census_code": "619",
+      "name": "Thiruvarur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-627",
+      "census_code": "627",
+      "name": "Thoothukkudi",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-276",
+      "census_code": "276",
+      "name": "Thoubal",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-594",
+      "census_code": "594",
+      "name": "Thrissur",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-424",
+      "census_code": "424",
+      "name": "Tikamgarh",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-309",
+      "census_code": "309",
+      "name": "Tinsukia",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-254",
+      "census_code": "254",
+      "name": "Tirap",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-614",
+      "census_code": "614",
+      "name": "Tiruchirappalli",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-628",
+      "census_code": "628",
+      "name": "Tirunelveli",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-633",
+      "census_code": "633",
+      "name": "Tiruppur",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-606",
+      "census_code": "606",
+      "name": "Tiruvannamalai",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-120",
+      "census_code": "120",
+      "name": "Tonk",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-267",
+      "census_code": "267",
+      "name": "Tuensang",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-571",
+      "census_code": "571",
+      "name": "Tumkur",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-130",
+      "census_code": "130",
+      "name": "Udaipur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-326",
+      "census_code": "326",
+      "name": "Udalguri",
+      "state_id": "IN-AS",
+      "state_name": "Assam",
+      "environmental_coverage": true
+    },
+    {
+      "id": "IN-DIST-19",
+      "census_code": "19",
+      "name": "Udhampur",
+      "state_id": "IN-JK",
+      "state_name": "Jammu & Kashmir",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-67",
+      "census_code": "67",
+      "name": "Udham Singh Nagar",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-569",
+      "census_code": "569",
+      "name": "Udupi",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-435",
+      "census_code": "435",
+      "name": "Ujjain",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-279",
+      "census_code": "279",
+      "name": "Ukhrul",
+      "state_id": "IN-MN",
+      "state_name": "Manipur",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-431",
+      "census_code": "431",
+      "name": "Umaria",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-29",
+      "census_code": "29",
+      "name": "Una",
+      "state_id": "IN-HP",
+      "state_name": "Himachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-156",
+      "census_code": "156",
+      "name": "Unnao",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-252",
+      "census_code": "252",
+      "name": "Upper Siang",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-249",
+      "census_code": "249",
+      "name": "Upper Subansiri",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-330",
+      "census_code": "330",
+      "name": "Uttar Dinajpur",
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-563",
+      "census_code": "563",
+      "name": "Uttara Kannada",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-56",
+      "census_code": "56",
+      "name": "Uttarkashi",
+      "state_id": "IN-UK",
+      "state_name": "Uttarakhand",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-486",
+      "census_code": "486",
+      "name": "Vadodara",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-220",
+      "census_code": "220",
+      "name": "Vaishali",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-491",
+      "census_code": "491",
+      "name": "Valsad",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-197",
+      "census_code": "197",
+      "name": "Varanasi",
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-605",
+      "census_code": "605",
+      "name": "Vellore",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-443",
+      "census_code": "443",
+      "name": "Vidisha",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-607",
+      "census_code": "607",
+      "name": "Viluppuram",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-625",
+      "census_code": "625",
+      "name": "Virudunagar",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-544",
+      "census_code": "544",
+      "name": "Visakhapatnam",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-543",
+      "census_code": "543",
+      "name": "Vizianagaram",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-540",
+      "census_code": "540",
+      "name": "Warangal",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-504",
+      "census_code": "504",
+      "name": "Wardha",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-502",
+      "census_code": "502",
+      "name": "Washim",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-590",
+      "census_code": "590",
+      "name": "Wayanad",
+      "state_id": "IN-KL",
+      "state_name": "Kerala",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-96",
+      "census_code": "96",
+      "name": "West",
+      "state_id": "IN-DL",
+      "state_name": "Delhi",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-242",
+      "census_code": "242",
+      "name": "West",
+      "state_id": "IN-SK",
+      "state_name": "Sikkim",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-293",
+      "census_code": "293",
+      "name": "West Garo Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-546",
+      "census_code": "546",
+      "name": "West Godavari",
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-246",
+      "census_code": "246",
+      "name": "West Kameng",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-296",
+      "census_code": "296",
+      "name": "West Khasi Hills",
+      "state_id": "IN-ML",
+      "state_name": "Meghalaya",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-440",
+      "census_code": "440",
+      "name": "West Nimar",
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-250",
+      "census_code": "250",
+      "name": "West Siang",
+      "state_id": "IN-AR",
+      "state_name": "Arunachal Pradesh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-289",
+      "census_code": "289",
+      "name": "West Tripura",
+      "state_id": "IN-TR",
+      "state_name": "Tripura",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-264",
+      "census_code": "264",
+      "name": "Wokha",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-580",
+      "census_code": "580",
+      "name": "Yadgir",
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-510",
+      "census_code": "510",
+      "name": "Yavatmal",
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-263",
+      "census_code": "263",
+      "name": "Zunheboto",
+      "state_id": "IN-NL",
+      "state_name": "Nagaland",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-407",
+      "census_code": "407",
+      "name": "Kabeerdham",
+      "state_id": "IN-CT",
+      "state_name": "Chhattisgarh",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-71",
+      "census_code": "71",
+      "name": "Yamunanagar",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-77",
+      "census_code": "77",
+      "name": "Jind",
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-109",
+      "census_code": "109",
+      "name": "Dausa",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-107",
+      "census_code": "107",
+      "name": "Karauli",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-108",
+      "census_code": "108",
+      "name": "Sawai Madhopur",
+      "state_id": "IN-RJ",
+      "state_name": "Rajasthan",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-240",
+      "census_code": "240",
+      "name": "Arwal",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-239",
+      "census_code": "239",
+      "name": "Jehanabad",
+      "state_id": "IN-BR",
+      "state_name": "Bihar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-618",
+      "census_code": "618",
+      "name": "Nagappattinam",
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-637",
+      "census_code": "637",
+      "name": "Karaikal",
+      "state_id": "IN-PY",
+      "state_name": "Puducherry",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-635",
+      "census_code": "635",
+      "name": "Puducherry",
+      "state_id": "IN-PY",
+      "state_name": "Puducherry",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-634",
+      "census_code": "634",
+      "name": "Yanam",
+      "state_id": "IN-PY",
+      "state_name": "Puducherry",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-493",
+      "census_code": "493",
+      "name": "Tapi",
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-638",
+      "census_code": "638",
+      "name": "Nicobar",
+      "state_id": "IN-AN",
+      "state_name": "Andaman & Nicobar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-640",
+      "census_code": "640",
+      "name": "South Andaman",
+      "state_id": "IN-AN",
+      "state_name": "Andaman & Nicobar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-639",
+      "census_code": "639",
+      "name": "North & Middle Andaman",
+      "state_id": "IN-AN",
+      "state_name": "Andaman & Nicobar",
+      "environmental_coverage": false
+    },
+    {
+      "id": "IN-DIST-587",
+      "census_code": "587",
+      "name": "Lakshadweep",
+      "state_id": "IN-LD",
+      "state_name": "Lakshadweep",
+      "environmental_coverage": false
+    }
+  ]
+}

@@ -19,6 +19,7 @@ from app.exceptions import (
     DistrictNotFoundError,
     InvalidMonthError,
     ProcessingNotConnectedError,
+    ProcessingError,
 )
 from app.models.schemas import EnvironmentMetadata, EnvironmentResponse
 from app.services import (
@@ -67,7 +68,13 @@ def calculate_environment(district_id: str, month: str) -> dict:
     rainfall = None
     surface_water = None
 
-    INDICATOR_ERRORS = (DataNotFoundError, DistrictNotFoundError, ProcessingNotConnectedError)
+    INDICATOR_ERRORS = (
+        DataNotFoundError,
+        DistrictNotFoundError,
+        ProcessingNotConnectedError,
+        ProcessingError,
+        RuntimeError,
+    )
 
     try:
         vegetation = ndvi_service.calculate_ndvi(district_id, month)

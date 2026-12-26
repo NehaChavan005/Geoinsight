@@ -125,3 +125,61 @@ def calculate_water_area(
         "water_percentage": float(water_percentage),
         "water_area_km2": float(water_area_km2),
     }
+
+
+def calculate_water_change(
+    baseline_path: str | Path,
+    comparison_path: str | Path,
+    boundary_path: str | Path,
+    threshold: float = DEFAULT_WATER_THRESHOLD,
+) -> dict:
+    """Compare two JRC occurrence rasters at the same district boundary.
+
+    Returns pixel counts for gain, loss, and unchanged water pixels. Missing
+    or unavailable rasters raise normal file/data errors; they are never
+    represented as zero change.
+    """
+    baseline = calculate_water_area(baseline_path, boundary_path, threshold)
+    comparison = calculate_water_area(comparison_path, boundary_path, threshold)
+
+    baseline_clipped, _, baseline_meta = clip_raster_to_boundary(
+        baseline_path, boundary_path
+    )
+    comparison_clipped, _, comparison_meta = clip_raster_to_boundary(
+        comparison_path, boundary_path
+    )
+    baseline_data = baseline_clipped[0].astype(np.float32)
+    comparison_data = comparison_clipped[0].astype(np.float32)
+    if baseline_data.shape != comparison_data.shape:
+        raise ValueError(
+            "Water change rasters are not grid-compatible after clipping."
+        )
+
+    baseline_nodata = baseline_meta.get("nodata")
+    comparison_nodata = comparison_meta.get("nodata")
+    valid = np.isfinite(baseline_data) & np.isfinite(comparison_data)
+    if baseline_nodata is not None:
+        valid &= baseline_data != baseline_nodata
+    if comparison_nodata is not None:
+        valid &= comparison_data != comparison_nodata
+
+    baseline_water = valid & (baseline_data >= threshold)
+    comparison_water = valid & (comparison_data >= threshold)
+    gain = int(np.count_nonzero(comparison_water & ~baseline_water))
+    loss = int(np.count_nonzero(baseline_water & ~comparison_water))
+    unchanged_water = int(np.count_nonzero(baseline_water & comparison_water))
+    valid_pixels = int(np.count_nonzero(valid))
+    pixel_area_m2 = _pixel_area_m2(comparison_meta)
+
+    return {
+        "baseline": baseline,
+        "comparison": comparison,
+        "valid_pixels": valid_pixels,
+        "water_gain_pixels": gain,
+        "water_loss_pixels": loss,
+        "unchanged_water_pixels": unchanged_water,
+        "water_gain_area_km2": gain * pixel_area_m2 / 1_000_000.0,
+        "water_loss_area_km2": loss * pixel_area_m2 / 1_000_000.0,
+        "net_area_change_km2": (gain - loss) * pixel_area_m2 / 1_000_000.0,
+        "threshold": threshold,
+    }

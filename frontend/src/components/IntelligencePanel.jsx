@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
-import { Leaf, Cpu, ChevronRight } from 'lucide-react';
+import { Leaf, Cpu, ChevronRight, Send } from 'lucide-react';
+import { useState } from 'react';
+import { askAssistant } from '../services/apiClient';
 import GlassCard from './GlassCard';
 
 const THUMBNAILS = [
@@ -27,7 +29,41 @@ const QUICK_STATS = (data) => [
   { label: 'Cached', value: data?.metadata?.cached ? 'Yes' : 'No' },
 ];
 
-export default function IntelligencePanel({ data, insight, loading, isLightMode }) {
+export default function IntelligencePanel({ data, insight, ml, loading, isLightMode }) {
+  const [chatInput, setChatInput] = useState('');
+  const [chatHistory, setChatHistory] = useState([]);
+  const [chatLoading, setChatLoading] = useState(false);
+
+  const sendQuestion = async (question) => {
+    const text = (question || chatInput).trim();
+    if (!text) return;
+    setChatLoading(true);
+    setChatHistory((history) => [...history, { role: 'user', text }]);
+    try {
+      const response = await askAssistant(text, {
+        district: data?.district,
+        state: data?.state,
+        month: data?.month,
+      });
+      setChatHistory((history) => [
+        ...history,
+        {
+          role: 'assistant',
+          text: response.answer,
+          sources: response.sources || [],
+          uncertainty: response.uncertainty,
+        },
+      ]);
+    } catch (error) {
+      setChatHistory((history) => [
+        ...history,
+        { role: 'assistant', text: error.message || 'Assistant request failed.', sources: [] },
+      ]);
+    } finally {
+      setChatLoading(false);
+      setChatInput('');
+    }
+  };
   const insightText =
     insight?.insight ||
     'Select a district and month, then Generate Report to receive a natural-language environmental summary powered by Llama 3.2.';
@@ -80,6 +116,94 @@ export default function IntelligencePanel({ data, insight, loading, isLightMode 
             )}
           </div>
           <p className={`text-sm leading-relaxed min-h-[72px] ${isLightMode ? 'text-slate-600' : 'text-sky-200/80'}`}>{insightText}</p>
+        </div>
+      </GlassCard>
+
+      {ml?.model && (
+        <GlassCard className="p-4" delay={0.58} isLightMode={isLightMode}>
+          <h3 className={`text-sm font-semibold mb-3 ${primaryText}`}>ML Environmental Model</h3>
+          <div className="grid grid-cols-2 gap-2.5">
+            {Object.entries(ml.model.baseline_metrics?.random_forest || {}).map(([metric, value]) => (
+              <div key={metric} className={interactiveCard}>
+                <p className={`text-[10px] uppercase tracking-wider ${secondaryText}`}>{metric}</p>
+                <p className={`text-sm font-semibold mt-0.5 ${primaryText}`}>
+                  {typeof value === 'number' ? value.toFixed(3) : value}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-3">
+            {(ml.model.feature_importance || []).slice(0, 3).map((item) => (
+              <div key={item.feature} className="flex justify-between text-xs py-1">
+                <span className={secondaryText}>{item.feature}</span>
+                <span className={primaryText}>{item.permutation_importance.toFixed(4)}</span>
+              </div>
+            ))}
+          </div>
+          <p className={`mt-3 text-[10px] leading-relaxed ${secondaryText}`}>
+            Cross-sectional June 2026 model. Not a long-term forecast or production accuracy claim.
+          </p>
+        </GlassCard>
+      )}
+
+      <GlassCard className="p-4" delay={0.62} isLightMode={isLightMode}>
+        <h3 className={`text-sm font-semibold mb-3 ${primaryText}`}>Environmental Assistant</h3>
+        <div className="flex flex-wrap gap-2 mb-3">
+          {[
+            'Which districts show unusual vegetation decline?',
+            'Summarize environmental trends for Assam.',
+            'How has surface-water coverage changed?',
+          ].map((question) => (
+            <button
+              key={question}
+              type="button"
+              onClick={() => sendQuestion(question)}
+              className={`text-[10px] px-2.5 py-1.5 rounded-lg border ${
+                isLightMode
+                  ? 'border-sky-100 bg-sky-50 text-slate-700'
+                  : 'border-white/10 bg-white/5 text-sky-200'
+              }`}
+            >
+              {question}
+            </button>
+          ))}
+        </div>
+        <div className={`max-h-48 overflow-y-auto rounded-xl p-3 mb-3 ${isLightMode ? 'bg-slate-50' : 'bg-slate-950/40'}`}>
+          {chatHistory.length === 0 ? (
+            <p className={`text-xs ${secondaryText}`}>Ask a data-grounded environmental question.</p>
+          ) : chatHistory.map((message, index) => (
+            <div key={`${message.role}-${index}`} className="mb-3">
+              <p className={`text-[10px] uppercase tracking-wider mb-1 ${secondaryText}`}>{message.role}</p>
+              <p className={`text-xs leading-relaxed ${primaryText}`}>{message.text}</p>
+              {message.sources?.length > 0 && (
+                <p className={`text-[10px] mt-1 ${secondaryText}`}>
+                  Sources: {message.sources.map((source) => source.source).join(', ')}
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+        <div className="flex gap-2">
+          <input
+            value={chatInput}
+            onChange={(event) => setChatInput(event.target.value)}
+            onKeyDown={(event) => event.key === 'Enter' && sendQuestion()}
+            placeholder="Ask about environmental data..."
+            className={`flex-1 min-w-0 rounded-lg px-3 py-2 text-xs outline-none ${
+              isLightMode
+                ? 'border border-sky-100 bg-white text-slate-800'
+                : 'border border-white/10 bg-slate-950/40 text-white'
+            }`}
+          />
+          <button
+            type="button"
+            onClick={() => sendQuestion()}
+            disabled={chatLoading}
+            className="w-9 h-9 rounded-lg bg-cyan-500 text-white flex items-center justify-center disabled:opacity-50"
+            aria-label="Send assistant question"
+          >
+            <Send size={14} />
+          </button>
         </div>
       </GlassCard>
 

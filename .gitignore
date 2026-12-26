@@ -26,3 +26,10 @@ data/cache.sqlite3
 # Frontend generated files
 frontend/node_modules/
 frontend/dist/
+
+# Module 1/2/3 generated runtime data
+data/admin_download/
+data/regions.sqlite3
+data/dataset_catalog.sqlite3
+models/
+.pytest_cache/

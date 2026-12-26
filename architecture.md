@@ -146,3 +146,92 @@ GET /api/v1/environment?district=kamrup&month=2026-06
 GET /api/v1/environment?district=kamrup&month=2026-06
   → cache hit, return cached:true
 ```
+
+## Module 1 administrative hierarchy
+
+```mermaid
+flowchart LR
+    UI[Leaflet + React selector] --> API[FastAPI regions router]
+    API --> STORE[regions.sqlite3]
+    STORE --> COUNTRY[India / IND]
+    STORE --> STATE[36 states and UTs]
+    STORE --> DISTRICT[641 Census 2011 districts]
+    STATE --> STATEBOUND[State GeoJSON]
+    DISTRICT --> DISTBOUND[District GeoJSON]
+    UI --> ENV[Existing environmental API]
+    ENV --> COVERAGE[environmental_coverage flag]
+    ENV --> RASTER[Configured raster data only]
+```
+
+Stable IDs:
+
+- Country: `IND`
+- State/UT: `IN-<ISO-style code>` such as `IN-AS`
+- District: `IN-DIST-<Census 2011 code>`
+
+The region store is independent of environmental availability. A district that
+has no NDVI/rainfall/water raster remains selectable and returns a valid
+geographical boundary. Existing `kamrup` and Assam functionality are preserved
+through legacy aliases and the existing boundary file.
+
+## Module 2 environmental ingestion and processing
+
+```mermaid
+flowchart LR
+    ACQ[Scheduled acquisition: GEE/CHIRPS/JRC] --> VAL[Dataset validation]
+    VAL --> DUP[SHA-256 duplicate detection]
+    VAL --> PRE[Raster pre-processing and CRS checks]
+    PRE --> CLIP[District raster clipping]
+    CLIP --> STAT[NDVI/rainfall/water statistics]
+    PRE --> COG[Background COG creation]
+    COG --> TILES[TiTiler/raster tile service]
+    STAT --> CAT[Dataset provenance and environment catalog]
+    CAT --> API[Environmental/FastAPI endpoints]
+    API --> UI[Leaflet overlays and dashboard]
+```
+
+National processing must run through jobs rather than normal API requests.
+Missing rasters and partial processing failures remain partial response states;
+they are never converted into measured zero values.
+
+## Module 3 machine-learning boundary
+
+```mermaid
+flowchart LR
+    DATA[Real Assam district JSON] --> PREP[Pandas/NumPy preparation]
+    PREP --> ANOM[Isolation/robust anomaly models]
+    PREP --> BASE[Mean/linear baselines]
+    PREP --> RF[NumPy random forest]
+    ANOM --> REG[Versioned model registry]
+    BASE --> REG
+    RF --> REG
+    REG --> MLAPI[ML FastAPI routes]
+    MLAPI --> DASH[Anomaly and model-performance dashboard]
+```
+
+The current machine-learning dataset is cross-sectional. Model metrics apply
+only to the June 2026 district holdout. They are not environmental forecasts
+and must not be presented as national production accuracy.
+
+## Module 4 grounded assistant architecture
+
+```mermaid
+flowchart LR
+    Q[User question] --> VAL[Input and injection validation]
+    VAL --> TOOLS[Read-only environmental tools]
+    TOOLS --> DB[Region and environment data]
+    TOOLS --> ML[Versioned ML anomaly outputs]
+    TOOLS --> DOCS[Lexical documentation RAG]
+    DB --> CONTEXT[Validated tool context]
+    ML --> CONTEXT
+    DOCS --> CONTEXT
+    CONTEXT --> LLM[Ollama structured generation]
+    CONTEXT --> FALLBACK[Deterministic fallback]
+    LLM --> OUTPUT[Validated grounded answer]
+    FALLBACK --> OUTPUT
+    OUTPUT --> UI[Chat history and source references]
+```
+
+Numerical statistics and ML outputs are retrieved directly from data/APIs.
+RAG retrieves methodology and documentation only. Missing data is reported as
+unavailable rather than estimated or converted to zero.

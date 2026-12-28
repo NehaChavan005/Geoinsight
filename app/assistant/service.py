@@ -28,6 +28,68 @@ INJECTION_PATTERNS = (
     r"pretend to (be|have)",
 )
 
+ASSISTANT_TOOLS = [
+    {
+        "type": "function",
+        "function": {
+            "name": "district_lookup",
+            "description": "Look up a real district from the GeoInsight Assam environmental dataset.",
+            "parameters": {
+                "type": "object",
+                "properties": {"name": {"type": "string"}},
+                "required": ["name"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "environmental_statistics",
+            "description": "Retrieve real NDVI, rainfall, and surface-water statistics for a district.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "district": {"type": "string"},
+                    "month": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"},
+                },
+                "required": ["district"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "ml_anomalies",
+            "description": "Retrieve districts flagged by real trained anomaly models.",
+            "parameters": {"type": "object", "properties": {}},
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "state_summary",
+            "description": "Retrieve an aggregate real environmental summary for Assam.",
+            "parameters": {
+                "type": "object",
+                "properties": {"state": {"type": "string"}},
+                "required": ["state"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "trend_analysis",
+            "description": "Check whether a real district time-series trend can be calculated.",
+            "parameters": {
+                "type": "object",
+                "properties": {"district": {"type": "string"}},
+                "required": ["district"],
+            },
+        },
+    },
+]
+
 
 def validate_question(question: str) -> str:
     if not isinstance(question, str):
@@ -40,6 +102,111 @@ def validate_question(question: str) -> str:
         if re.search(pattern, lowered):
             raise ValueError("The question contains a prompt-injection instruction.")
     return question
+
+
+def _execute_tool_call(call: dict) -> dict:
+    function = call.get("function") or {}
+    name = function.get("name")
+    arguments = function.get("arguments") or {}
+    if isinstance(arguments, str):
+        try:
+            arguments = json.loads(arguments)
+        except json.JSONDecodeError:
+            return {"error": "invalid tool arguments"}
+
+    handlers = {
+        "district_lookup": lambda: district_lookup(str(arguments.get("name", ""))),
+        "environmental_statistics": lambda: environmental_statistics(
+            str(arguments.get("district", "")),
+            str(arguments.get("month", "2026-06")),
+        ),
+        "ml_anomalies": ml_anomalies,
+        "state_summary": lambda: state_summary(str(arguments.get("state", ""))),
+        "trend_analysis": lambda: trend_analysis(str(arguments.get("district", ""))),
+    }
+    handler = handlers.get(name)
+    if handler is None:
+        return {"error": "tool not approved"}
+    try:
+        return handler()
+    except Exception as exc:
+        return {"error": f"tool execution failed: {exc}"}
+
+
+def _ollama_tool_loop(question: str, context_input: dict | None = None) -> dict | None:
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                "You are GeoInsight's environmental assistant. "
+                "Use approved tools for numerical, anomaly, district, state, and trend facts. "
+                "Never invent values. If tools return unavailable, say unavailable."
+            ),
+        },
+        {
+            "role": "user",
+            "content": json.dumps({
+                "question": question,
+                "selected_context": context_input or {},
+            }),
+        },
+    ]
+    tool_results = []
+    tools_called = []
+    for _ in range(4):
+        payload = json.dumps({
+            "model": OLLAMA_MODEL,
+            "messages": messages,
+            "tools": ASSISTANT_TOOLS,
+            "stream": False,
+            "format": "json",
+            "options": {"temperature": 0.0},
+        }).encode("utf-8")
+        request = urllib.request.Request(
+            f"{OLLAMA_URL}/api/chat",
+            data=payload,
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=12.0) as response:
+            body = json.loads(response.read().decode("utf-8"))
+        message = body.get("message") or {}
+        calls = message.get("tool_calls") or []
+        if not calls:
+            content = message.get("content") or ""
+            try:
+                answer = json.loads(content)
+            except json.JSONDecodeError:
+                answer = {"answer": content}
+            if not isinstance(answer, dict):
+                return None
+            answer.setdefault("sources", [])
+            answer.setdefault("uncertainty", "Ollama tool-assisted response; verify against retrieved tool provenance.")
+            answer.setdefault("data_used", bool(tool_results))
+            answer["tools_called"] = tools_called
+            answer["tool_trace"] = tool_results
+            answer["fallback"] = False
+            answer["model"] = OLLAMA_MODEL
+            return answer
+
+        messages.append(message)
+        for call in calls[:3]:
+            function = call.get("function") or {}
+            name = function.get("name")
+            if not name:
+                continue
+            result = _execute_tool_call(call)
+            tools_called.append(name)
+            tool_results.append({
+                "tool": name,
+                "arguments": function.get("arguments") or {},
+                "result": result,
+            })
+            messages.append({
+                "role": "tool",
+                "tool_name": name,
+                "content": json.dumps(result, ensure_ascii=False),
+            })
+    return None
 
 
 def _tool_context(question: str, context_input: dict | None = None) -> dict:
@@ -131,7 +298,7 @@ def _fallback_answer(question: str, context: dict) -> dict:
             f"NDVI {environment['ndvi']:.4f}; rainfall "
             f"{environment['rainfall_mm']:.2f} mm; surface water "
             f"{environment['water_percentage']:.2f}% "
-            f"({environment['water_area_km2']:.2f} km²). "
+            f"({environment['water_area_km2']:.2f} km2). "
             f"{environment['time_warning']}"
         )
     elif assam and assam["available"]:
@@ -229,6 +396,15 @@ def _validate_generated(answer: dict, context: dict) -> dict:
 def ask_assistant(question: str, context_input: dict | None = None) -> dict:
     question = validate_question(question)
     context = _tool_context(question, context_input)
+    try:
+        tool_answer = _ollama_tool_loop(question, context_input)
+        if tool_answer:
+            try:
+                return _validate_generated(tool_answer, context)
+            except ValueError:
+                pass
+    except Exception:
+        pass
     prompt = (
         "You are GeoInsight's environmental evidence assistant.\n"
         "Use ONLY the tool context below. Do not invent numbers, trends, or incidents.\n"

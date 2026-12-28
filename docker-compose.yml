@@ -1,0 +1,38 @@
+services:
+  api:
+    build: .
+    environment:
+      GEOINSIGHT_DATABASE_URL: postgresql+psycopg://geoinsight:geoinsight@postgres:5432/geoinsight
+      GEOINSIGHT_REDIS_URL: redis://redis:6379/0
+      GEOINSIGHT_DATA_DIR: /app/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+  postgres:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: geoinsight
+      POSTGRES_USER: geoinsight
+      POSTGRES_PASSWORD: geoinsight
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geoinsight -d geoinsight"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres_data:

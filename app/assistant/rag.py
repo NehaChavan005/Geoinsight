@@ -33,11 +33,36 @@ def _documents() -> list[dict]:
     return documents
 
 
+def _chunk_text(text: str, source: str, chunk_words: int = 220) -> list[dict]:
+    words = text.split()
+    chunks = []
+    for offset in range(0, len(words), chunk_words):
+        chunk = " ".join(words[offset:offset + chunk_words])
+        chunks.append({
+            "source": source,
+            "section": f"chunk-{offset // chunk_words + 1}",
+            "content": chunk,
+        })
+    return chunks
+
+
 def _tokens(text: str) -> set[str]:
     return set(re.findall(r"[a-z0-9]+", text.lower()))
 
 
 def retrieve(query: str, limit: int = 4) -> list[dict]:
+    from app.assistant.vector_store import hybrid_search, reindex_documents
+
+    documents = _documents()
+    chunks = []
+    for document in documents:
+        chunks.extend(
+            _chunk_text(document["content"], document["source"])
+        )
+    reindex_documents(chunks)
+    hybrid = hybrid_search(query, limit=limit)
+    if hybrid:
+        return hybrid
     query_tokens = _tokens(query)
     if not query_tokens:
         return []

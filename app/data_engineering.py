@@ -162,6 +162,24 @@ def enqueue_job(job_id: str, job_type: str, dataset_id: str | None = None) -> di
     return {"id": job_id, "job_type": job_type, "status": "queued"}
 
 
+def get_job(job_id: str) -> dict | None:
+    with _connect() as conn:
+        row = conn.execute(
+            "SELECT * FROM processing_jobs WHERE id=?", (job_id,)
+        ).fetchone()
+    return dict(row) if row else None
+
+
+def list_jobs(limit: int = 100) -> list[dict]:
+    with _connect() as conn:
+        rows = conn.execute(
+            "SELECT * FROM processing_jobs "
+            "ORDER BY created_at DESC LIMIT ?",
+            (limit,),
+        ).fetchall()
+    return [dict(row) for row in rows]
+
+
 def run_job(job_id: str, work) -> dict:
     """Execute a registered background work function with retry status updates."""
     with _connect() as conn:

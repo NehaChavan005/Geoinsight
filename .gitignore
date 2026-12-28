@@ -30,6 +30,8 @@ frontend/dist/
 # Module 1/2/3 generated runtime data
 data/admin_download/
 data/regions.sqlite3
+data/geoinsight.sqlite3
+data/dataset_catalog.sqlite3
 data/dataset_catalog.sqlite3
 models/
 .pytest_cache/

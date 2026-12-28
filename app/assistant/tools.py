@@ -60,7 +60,12 @@ def environmental_statistics(district: str, month: str = "2026-06") -> dict:
 def ml_anomalies() -> dict:
     versions = list_versions()
     if not versions:
-        return {"available": False, "reason": "No trained model version is available."}
+        try:
+            from app.ml.training import train_models
+            trained = train_models()
+            versions = [trained["model_version"]]
+        except Exception as exc:
+            return {"available": False, "reason": f"No trained model could be created: {exc}"}
     try:
         from app.ml.model_registry import load_model
         artifact = load_model(versions[0], "isolation_forest")

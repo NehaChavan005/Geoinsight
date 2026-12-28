@@ -44,21 +44,69 @@ class AssistantRateLimitMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
         if request.url.path.startswith("/api/v1/assistant"):
             client = request.client.host if request.client else "unknown"
-            now = monotonic()
-            timestamps = self.requests[client]
-            while timestamps and now - timestamps[0] >= self.window_seconds:
-                timestamps.popleft()
-            if len(timestamps) >= self.limit:
-                return JSONResponse(
-                    status_code=429,
-                    content={
-                        "error": {
-                            "code": "ASSISTANT_RATE_LIMITED",
-                            "message": "Too many assistant requests. Try again later.",
-                        }
-                    },
-                )
-            timestamps.append(now)
+            redis_url = os.environ.get("GEOINSIGHT_REDIS_URL")
+            if redis_url:
+                try:
+                    import redis
+                    redis_client = redis.from_url(redis_url, decode_responses=True)
+                    key = f"geoinsight:assistant:{client}"
+                    count = redis_client.incr(key)
+                    if count == 1:
+                        redis_client.expire(key, self.window_seconds)
+                    ttl = redis_client.ttl(key)
+                    if count > self.limit:
+                        return JSONResponse(
+                            status_code=429,
+                            headers={"Retry-After": str(max(ttl, 1))},
+                            content={"error": {"code": "ASSISTANT_RATE_LIMITED", "message": "Too many assistant requests. Try again later."}},
+                        )
+                except Exception as exc:
+                    logging.getLogger(__name__).warning("Redis rate limiter unavailable; using local fallback: %s", exc)
+                    return await self._local_dispatch(request, call_next, client)
+            else:
+                return await self._local_dispatch(request, call_next, client)
+        return await call_next(request)
+
+    async def _local_dispatch(self, request: Request, call_next, client: str):
+        now = monotonic()
+        timestamps = self.requests[client]
+        while timestamps and now - timestamps[0] >= self.window_seconds:
+            timestamps.popleft()
+        if len(timestamps) >= self.limit:
+            return JSONResponse(
+                status_code=429,
+                headers={"Retry-After": str(self.window_seconds)},
+                content={
+                    "error": {
+                        "code": "ASSISTANT_RATE_LIMITED",
+                        "message": "Too many assistant requests. Try again later.",
+                    }
+                },
+            )
+        timestamps.append(now)
+        return await call_next(request)
+
+
+class OptionalApiKeyMiddleware(BaseHTTPMiddleware):
+    """Require an API key only when GEOINSIGHT_API_KEY is explicitly configured."""
+
+    async def dispatch(self, request: Request, call_next):
+        configured_key = os.environ.get("GEOINSIGHT_API_KEY")
+        if not configured_key:
+            return await call_next(request)
+        if request.url.path in {"/healthz", "/readyz", "/openapi.json", "/docs", "/redoc"}:
+            return await call_next(request)
+        supplied_key = request.headers.get("X-API-Key")
+        if supplied_key != configured_key:
+            return JSONResponse(
+                status_code=401,
+                content={
+                    "error": {
+                        "code": "UNAUTHORIZED",
+                        "message": "A valid X-API-Key header is required.",
+                    }
+                },
+            )
         return await call_next(request)
 
 app = FastAPI(
@@ -175,6 +223,7 @@ app.add_middleware(
 )
 
 app.add_middleware(AssistantRateLimitMiddleware)
+app.add_middleware(OptionalApiKeyMiddleware)
 
 app.include_router(districts.router)
 app.include_router(environment.router)
@@ -195,3 +244,16 @@ app.include_router(assistant.router)
 )
 def healthz() -> HealthResponse:
     return HealthResponse(status="ok")
+
+
+@app.get("/readyz", tags=["Health"], summary="Readiness check")
+def readyz():
+    checks = {"api": "ok"}
+    try:
+        from app.admin.region_store import list_states
+        checks["regions"] = "ok" if list_states(limit=1)["total"] >= 1 else "degraded"
+    except Exception as exc:
+        checks["regions"] = f"unavailable:{exc.__class__.__name__}"
+    if any(str(value).startswith("unavailable") for value in checks.values()):
+        return JSONResponse(status_code=503, content={"status": "not_ready", "checks": checks})
+    return {"status": "ready", "checks": checks}

@@ -183,6 +183,21 @@ def train_models() -> dict:
     isolation.fit(scaled)
     anomaly_labels = isolation.predict(scaled)
     anomaly_scores = isolation.decision_scores(scaled)
+    isolation_algorithm = "NumPy Isolation Forest"
+    try:
+        from sklearn.ensemble import IsolationForest as SklearnIsolationForest
+        sklearn_isolation = SklearnIsolationForest(
+            n_estimators=300,
+            contamination=0.15,
+            random_state=42,
+        )
+        sklearn_isolation.fit(scaled)
+        anomaly_labels = sklearn_isolation.predict(scaled)
+        anomaly_scores = -sklearn_isolation.score_samples(scaled)
+        isolation = sklearn_isolation
+        isolation_algorithm = "scikit-learn IsolationForest"
+    except Exception:
+        pass
     robust = _robust_z(prepared, FEATURES)
     robust_anomaly = robust.abs().max(axis=1) > 3.5
 
@@ -216,6 +231,46 @@ def train_models() -> dict:
     linear_prediction = _linear_regression(x_train, y_train, x_test)
     forest = RandomForestAssociator(random_state=42).fit(x_train, y_train)
     forest_prediction = forest.predict(x_test)
+    runtime_algorithm = "NumPy Random Forest association"
+    try:
+        from sklearn.ensemble import RandomForestRegressor
+        from sklearn.inspection import permutation_importance
+        sklearn_forest = RandomForestRegressor(
+            n_estimators=300,
+            max_depth=4,
+            min_samples_leaf=2,
+            random_state=42,
+            n_jobs=-1,
+        )
+        sklearn_forest.fit(x_train, y_train)
+        sklearn_prediction = sklearn_forest.predict(x_test)
+        forest = sklearn_forest
+        forest_prediction = sklearn_prediction
+        runtime_algorithm = "scikit-learn RandomForestRegressor"
+
+        permutation = permutation_importance(
+            sklearn_forest,
+            x_test,
+            y_test,
+            n_repeats=30,
+            random_state=42,
+            scoring="neg_mean_absolute_error",
+        )
+        feature_names = ["ndvi", "water_percentage"]
+        sklearn_feature_importance = [
+            {
+                "feature": feature_names[index],
+                "permutation_importance": float(permutation.importances_mean[index]),
+                "standard_deviation": float(permutation.importances_std[index]),
+            }
+            for index in np.argsort(permutation.importances_mean)[::-1]
+        ]
+        feature_importance = sklearn_feature_importance
+    except Exception:
+        forest = RandomForestAssociator(random_state=42).fit(x_train, y_train)
+        forest_prediction = forest.predict(x_test)
+        runtime_algorithm = "NumPy Random Forest association"
+        feature_importance = []
 
     baseline_metrics = {
         "mean_baseline": {**_metrics(y_test, mean_baseline), "test_rows": len(y_test)},
@@ -223,24 +278,25 @@ def train_models() -> dict:
         "random_forest": {**_metrics(y_test, forest_prediction), "test_rows": len(y_test)},
     }
 
-    feature_importance = []
-    forest_mae = _metrics(y_test, forest_prediction)["mae"]
-    for feature_index, feature_name in enumerate(["ndvi", "water_percentage"]):
-        differences = []
-        for repetition in range(30):
-            shuffled = x_test.copy()
-            shuffled[:, feature_index] = shuffled[
-                np.random.default_rng(42 + repetition).permutation(len(shuffled)),
-                feature_index,
-            ]
-            shuffled_mae = _metrics(y_test, forest.predict(shuffled))["mae"]
-            differences.append(shuffled_mae - forest_mae)
-        feature_importance.append({
-            "feature": feature_name,
-            "permutation_importance": float(np.mean(differences)),
-            "standard_deviation": float(np.std(differences, ddof=1)),
-        })
-    feature_importance.sort(key=lambda item: item["permutation_importance"], reverse=True)
+    if not feature_importance:
+        forest_mae = _metrics(y_test, forest_prediction)["mae"]
+        feature_importance = []
+        for feature_index, feature_name in enumerate(["ndvi", "water_percentage"]):
+            differences = []
+            for repetition in range(30):
+                shuffled = x_test.copy()
+                shuffled[:, feature_index] = shuffled[
+                    np.random.default_rng(42 + repetition).permutation(len(shuffled)),
+                    feature_index,
+                ]
+                shuffled_mae = _metrics(y_test, forest.predict(shuffled))["mae"]
+                differences.append(shuffled_mae - forest_mae)
+            feature_importance.append({
+                "feature": feature_name,
+                "permutation_importance": float(np.mean(differences)),
+                "standard_deviation": float(np.std(differences, ddof=1)),
+            })
+        feature_importance.sort(key=lambda item: item["permutation_importance"], reverse=True)
 
     version = datetime.now(timezone.utc).strftime("v%Y%m%d-%H%M%S")
     common = {
@@ -258,7 +314,7 @@ def train_models() -> dict:
     }
     save_model(version, "isolation_forest", {"model": isolation, "scaler": {"mean": means, "std": stds}, "anomalies": anomaly_rows}, {
         **common,
-        "algorithm": "NumPy Isolation Forest",
+        "algorithm": isolation_algorithm,
         "features": FEATURES,
     })
     save_model(version, "statistical_anomaly", {"robust_z_threshold": 3.5}, {
@@ -268,7 +324,7 @@ def train_models() -> dict:
     })
     save_model(version, "rainfall_model", {"model": forest, "feature_names": ["ndvi", "water_percentage"], "training_mean": float(np.mean(y_train))}, {
         **common,
-        "algorithm": "NumPy Random Forest association",
+        "algorithm": runtime_algorithm,
         "target": "rainfall_mm",
         "features": ["ndvi", "water_percentage"],
         "baseline_metrics": baseline_metrics,
@@ -301,9 +357,16 @@ def predict_rainfall(version: str, district: str) -> dict:
     values = row.iloc[0]
     features = np.array([[values["ndvi"], values["water_percentage"]]], dtype=float)
     prediction = float(forest.predict(features)[0])
-    tree_predictions = np.array([
-        forest._predict_tree(tree, features[0]) for tree in forest.trees
-    ])
+    if hasattr(forest, "estimators_"):
+        tree_predictions = np.array([
+            float(tree.predict(features)[0]) for tree in forest.estimators_
+        ])
+    elif hasattr(forest, "trees"):
+        tree_predictions = np.array([
+            forest._predict_tree(tree, features[0]) for tree in forest.trees
+        ])
+    else:
+        tree_predictions = np.array([prediction])
     uncertainty = float(np.std(tree_predictions, ddof=1))
     metadata = load_metadata(version, "rainfall_model") or {}
     return {

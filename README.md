@@ -393,3 +393,17 @@ values. Missing or historical comparisons are returned as unavailable.
 See [MODULE4.md](MODULE4.md) and [API.md](API.md) for tool safety,
 prompt-injection protection, RAG design, fallback behavior, exercises, and
 interview questions.
+
+## Production configuration
+
+Copy `.env.example` and configure database, Redis, API key, Ollama, and Earth
+Engine settings. SQLite remains available for local development:
+
+```bash
+python -m alembic upgrade head
+docker compose up --build
+```
+
+PostgreSQL/PostGIS and Redis are optional production infrastructure. Native
+Rasterio/GDAL processing should run in Docker or an approved Linux/Conda
+runtime rather than bypassing Windows security controls.

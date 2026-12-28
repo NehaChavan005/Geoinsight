@@ -55,3 +55,36 @@ def list_versions() -> list[str]:
         (path.name for path in MODEL_ROOT.iterdir() if path.is_dir()),
         reverse=True,
     )
+
+
+def promote_or_rollback(version: str) -> dict:
+    metadata = load_metadata(version, "rainfall_model")
+    if metadata is None:
+        raise FileNotFoundError(version)
+    promotion_path = MODEL_ROOT / "active-version.txt"
+    promotion_path.write_text(version, encoding="utf-8")
+    return {"active_version": version, "promoted": True}
+
+
+def get_active_version() -> str | None:
+    promotion_path = MODEL_ROOT / "active-version.txt"
+    if promotion_path.is_file():
+        return promotion_path.read_text(encoding="utf-8").strip()
+    versions = list_versions()
+    return versions[0] if versions else None
+
+
+def log_prediction(version: str, district: str, prediction: float, observed: float | None = None) -> dict:
+    log_path = MODEL_ROOT / "prediction-log.jsonl"
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    record = {
+        "version": version,
+        "district": district,
+        "prediction": prediction,
+        "observed": observed,
+        "logged_at": utc_now(),
+    }
+    with log_path.open("a", encoding="utf-8") as handle:
+        import json
+        handle.write(json.dumps(record) + "\n")
+    return record
